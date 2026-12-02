@@ -4,7 +4,7 @@
 
 Datos clave:
 
-- Precio fijo anual, sin planes mensuales y sin pagar por trabajador: Básico hasta 249 trabajadores (450 €/año), Medio hasta 499 (800 €/año) y Premium hasta 999 (1.500 €/año). Todos los módulos incluidos.
+- Precio fijo anual, sin planes mensuales y sin pagar por trabajador: Básico hasta 249 trabajadores (450 €/año + IVA), Medio hasta 499 (800 €/año + IVA) y Premium hasta 999 (1.500 €/año + IVA). Todos los módulos incluidos.
 - Pensado para pymes de construcción, empresas de servicios (limpieza, mantenimiento), talleres mecánicos y talleres de chapa y pintura.
 - Cumple la normativa española de registro de jornada.
 - Disponible en web y como app Android.

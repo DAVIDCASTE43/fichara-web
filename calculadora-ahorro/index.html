@@ -162,7 +162,7 @@
 </div>
 
 <div class="info-legal">
-  <p><strong>Nota:</strong> los precios de Factorial, Sesame HR y Bizneo HR son estimaciones basadas en tarifas públicas de sus planes de entrada, consultadas en fuentes especializadas del sector en 2026. Pueden variar según el plan contratado, promociones vigentes o negociación directa con el proveedor. Consulta siempre la web oficial de cada uno para la tarifa exacta. El precio de FichaRA (450€/año hasta 249 empleados, 800€/año de 250 a 499, 1.500€/año de 500 a 999) es el vigente en fichara.com.</p>
+  <p><strong>Nota:</strong> los precios de Factorial, Sesame HR y Bizneo HR son estimaciones basadas en tarifas públicas de sus planes de entrada, consultadas en fuentes especializadas del sector en 2026. Pueden variar según el plan contratado, promociones vigentes o negociación directa con el proveedor. Consulta siempre la web oficial de cada uno para la tarifa exacta. El precio de FichaRA (450€/año + IVA hasta 249 empleados, 800€/año + IVA de 250 a 499, 1.500€/año + IVA de 500 a 999) es el vigente en fichara.com.</p>
 </div>
 </main>
 
@@ -215,7 +215,7 @@
     ];
 
     tablaBody.innerHTML = filas.map(f =>
-      `<tr class="${f.destacada ? 'fila-fichara' : ''}"><td>${f.nombre}</td><td>${fmt(f.precio)}/año</td></tr>`
+      `<tr class="${f.destacada ? 'fila-fichara' : ''}"><td>${f.nombre}</td><td>${fmt(f.precio)}/año${f.destacada ? ' + IVA' : ''}</td></tr>`
     ).join('');
 
     const maxCompetencia = Math.max(factorial, sesame, bizneo);
