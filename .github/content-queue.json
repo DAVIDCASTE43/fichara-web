@@ -451,6 +451,949 @@
         ]
       },
       "published_on": "2026-11-20"
+    },
+    {
+      "slug": "preparar-incorporacion-empleado-primeros-dias",
+      "title": "Cómo preparar la incorporación de un empleado durante sus primeros días",
+      "description": "Organiza contactos, instrucciones y comprobaciones para una incorporación: qué preparar, qué explicar y cómo recoger dudas durante la primera semana.",
+      "category": "Organización del equipo",
+      "status": "ready",
+      "intro": [
+        "La incorporación de una persona no se resuelve entregando una contraseña. También necesita saber dónde empieza su trabajo, a quién preguntar y cómo comunicar algo que no entiende. Una lista breve puede ayudar a distinguir lo preparado de lo que solo se ha dado por supuesto.",
+        "Esta es una propuesta de acogida organizativa, no una relación de trámites laborales ni de obligaciones. Puedes adaptarla al puesto y al tamaño del equipo. Su alcance es el comienzo del trabajo cotidiano: contactos, instrucciones, acceso a información y seguimiento de dudas."
+      ],
+      "sections": [
+        {
+          "heading": "Antes de llegar: preparar un recorrido concreto",
+          "paragraphs": [
+            "Elige una persona de referencia y una alternativa para cuando no esté. Prepara el lugar de encuentro, la hora acordada y una explicación sencilla del primer día. Si hay varios centros, escribe cuál corresponde; un nombre comercial puede no bastar para encontrar la entrada correcta.",
+            "Separa lo que la empresa debe preparar de lo que necesita explicar. Tener un acceso creado no significa que la persona sepa utilizarlo. Propón un recorrido corto: localizar las instrucciones del puesto, identificar el canal de consulta y practicar el registro de entrada y salida con acompañamiento."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Durante la acogida: comprobar sin convertirlo en un examen",
+          "paragraphs": [
+            "Pide que la persona explique con sus palabras qué haría si olvida una salida o recibe dos instrucciones distintas. La respuesta permite detectar una explicación incompleta. Si no sabe contestar, revisa primero lo que se le ha contado; no interpretes una duda inicial como falta de interés.",
+            "Ejemplo ficticio: Marta se incorpora a una empresa de mantenimiento y conoce a su encargado, pero no sabe quién atiende las consultas de administración. La persona de referencia añade ese contacto y acuerda revisar las dudas al terminar el segundo día. No necesita repetir toda la presentación: necesita resolver ese hueco."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para la primera semana",
+          "paragraphs": [
+            "Marca cada punto después de comprobarlo con la persona incorporada. La hoja CSV propuesta permite anotar una próxima acción; una casilla pendiente no debería desaparecer porque haya terminado el primer día."
+          ],
+          "bullets": [
+            "Confirmar centro, punto de encuentro y persona de referencia.",
+            "Preparar instrucciones del puesto y explicar dónde consultarlas.",
+            "Comprobar el acceso necesario sin compartir contraseñas entre compañeros.",
+            "Practicar el circuito de fichaje y el aviso de incidencias.",
+            "Identificar a quién dirigir consultas operativas y administrativas.",
+            "Reservar una conversación breve para recoger dudas de la primera semana."
+          ]
+        },
+        {
+          "heading": "Preguntas para revisar la acogida y dar el siguiente paso",
+          "paragraphs": [
+            "¿Puede encontrar las instrucciones sin pedir que se las reenvíen? ¿Sabe quién responde si falta su referencia? ¿Qué tarea todavía no ha practicado? ¿Hay alguna indicación que contradiga otra? Anota una respuesta y una acción concreta, en lugar de cerrar la acogida con un genérico «todo explicado».",
+            "La web de FichaRA presenta un portal del empleado para consultar fichajes, solicitar días y descargar documentos.[1] Si quieres valorar esa parte de la acogida, puedes solicitar una demo y recorrerla desde el punto de vista de alguien que acaba de incorporarse. La lista organizativa sigue siendo una propuesta del equipo, no un proceso automático atribuido a la herramienta."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Qué llevar a una demo de una app de control horario: checklist del comprador",
+          "url": "https://fichara.com/blog/checklist-comprador-demo-app-control-horario/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-incorporacion-primeros-dias.csv",
+        "rows": [
+          [
+            "Comprobación",
+            "Responsable",
+            "Estado",
+            "Próxima acción"
+          ],
+          [
+            "Centro y punto de encuentro confirmados",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Referencia y contacto alternativo identificados",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Instrucciones localizadas y explicadas",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Acceso individual comprobado",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Fichaje y aviso de incidencias practicados",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Conversación de seguimiento acordada",
+            "",
+            "Pendiente",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "revision-semanal-incidencias-fichaje",
+      "title": "Revisión semanal de incidencias de fichaje: qué preguntar antes de corregir",
+      "description": "Propón una revisión semanal de incidencias con datos por confirmar, responsables y próximos pasos, sin rellenar huecos ni forzar coincidencias.",
+      "category": "Control horario",
+      "status": "ready",
+      "intro": [
+        "Una salida sin registrar y una entrada que no encaja con lo previsto no explican por sí solas qué ocurrió. Antes de modificar nada, conviene reunir contexto y escuchar a quien puede aclararlo. El objetivo de esta propuesta es ordenar la revisión, no hacer que todos los registros parezcan iguales.",
+        "Puedes reservar una revisión semanal si encaja con vuestro funcionamiento. Esa frecuencia es una elección organizativa, no un plazo legal ni una recomendación para dejar sin atender un problema urgente. Mantén un canal para comunicar incidencias cuando aparezcan y utiliza la reunión para resolver lo pendiente."
+      ],
+      "sections": [
+        {
+          "heading": "Preparar una lista de preguntas, no una lista de culpables",
+          "paragraphs": [
+            "Delimita el periodo y comprueba que la persona y la fecha están bien identificadas. Describe lo observado con precisión: «falta una salida» informa mejor que «horario incorrecto». Separa hechos visibles, explicación recibida y decisión pendiente para no convertir una interpretación en un dato confirmado.",
+            "Agrupa las consultas por responsable de aclaración. Si varias afectan a un mismo centro, pregunta si hubo una circunstancia compartida, sin darla por cierta. Evita enviar el detalle de toda la plantilla a quien solo necesita responder sobre un caso. La lista debe servir para preguntar mejor, no para ampliar la circulación de información."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Resolver un caso sin reconstruirlo de memoria",
+          "paragraphs": [
+            "Ejemplo ficticio: en un equipo de instalaciones aparece una salida sin registrar el martes. Administración consulta a la persona afectada, que recuerda haber cambiado de centro. El cambio aporta contexto, pero no determina la hora de salida. Dejan la incidencia pendiente hasta aclarar el dato con la información disponible.",
+            "Una vez contrastada la explicación, acuerdan quién actúa en el soporte utilizado y quién comprueba el resultado. Si no pueden resolverla, anotan qué falta y cuándo volverán a preguntar. No copian automáticamente el horario previsto ni la jornada de un compañero para completar la casilla vacía."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para una revisión breve",
+          "paragraphs": [
+            "Utiliza una fila por incidencia en el CSV. Puedes identificarla mediante una referencia interna y guardar los detalles personales en el lugar adecuado, en vez de duplicarlos en una hoja de seguimiento."
+          ],
+          "bullets": [
+            "Delimitar fechas e identificar el registro que se está revisando.",
+            "Describir el dato observado sin atribuir causas todavía.",
+            "Consultar a la persona que puede aclarar cada caso.",
+            "Separar explicación confirmada de información pendiente.",
+            "Asignar la actuación y comprobar después su resultado.",
+            "Conservar un próximo paso para los casos que siguen abiertos."
+          ]
+        },
+        {
+          "heading": "Preguntas para mejorar la semana siguiente",
+          "paragraphs": [
+            "¿Qué incidencias siguen abiertas por falta de una respuesta concreta? ¿Estamos preguntando a la persona adecuada? ¿Se repite una instrucción que no se entiende? ¿Alguien está confundiendo el horario previsto con lo sucedido? Propón un cambio pequeño en las instrucciones y comprueba en la siguiente revisión si ha aclarado el problema.",
+            "FichaRA anuncia en su web el registro de entrada y salida con PIN, móvil u ordenador.[1] Si estás valorando la herramienta, puedes solicitar una demo con una incidencia ficticia y preguntar cómo se consulta y se corrige, quién interviene y qué historial queda. Estas preguntas no presuponen una función concreta ni sustituyen la comprobación del procedimiento."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Parte diario de obra y fichaje: cómo organizarlos sin repetir datos",
+          "url": "https://fichara.com/blog/parte-diario-obra-fichaje-sin-duplicar-datos/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-revision-semanal-fichajes.csv",
+        "rows": [
+          [
+            "Referencia de incidencia",
+            "Dato por aclarar",
+            "Responsable",
+            "Estado",
+            "Próximo paso"
+          ],
+          [
+            "Caso 1",
+            "Confirmar persona y fecha",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Caso 1",
+            "Describir registro observado",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Caso 1",
+            "Consultar explicación",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Caso 1",
+            "Decidir actuación tras contraste",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Caso 1",
+            "Comprobar resultado",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Caso 1",
+            "Acordar seguimiento si sigue abierto",
+            "",
+            "Pendiente",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "vacaciones-solicitud-aprobacion-cobertura",
+      "title": "Vacaciones: cómo separar solicitud, aprobación y cobertura del trabajo",
+      "description": "Distingue petición, decisión y preparación de ausencias con una lista orientativa para comunicar respuestas y dejar el trabajo organizado.",
+      "category": "Vacaciones y equipo",
+      "status": "ready",
+      "intro": [
+        "«Ya he pedido esos días» y «esos días están aprobados» no significan lo mismo. Tampoco una aprobación explica por sí sola cómo queda el trabajo pendiente. Separar esas conversaciones puede ayudar a que cada persona entienda qué respuesta tiene y qué falta por organizar.",
+        "Este artículo propone un circuito interno de comunicación. No establece derechos, plazos, criterios legales de concesión ni prioridades entre empleados. Las decisiones deben encajar en las condiciones aplicables a vuestra empresa. Aquí nos centramos en identificar la petición, comunicar la decisión y preparar la ausencia sin confundir esos pasos."
+      ],
+      "sections": [
+        {
+          "heading": "Dar un significado claro a cada paso",
+          "paragraphs": [
+            "Propón tres etiquetas de trabajo: solicitud recibida, decisión comunicada y preparación de la ausencia revisada. Son referencias para vuestro procedimiento, no estados que debas suponer en una aplicación. Una solicitud recibida confirma que se ha visto la petición, no que la respuesta sea favorable.",
+            "Identifica quién responde y por qué canal lo hace. Si falta información, concreta cuál en lugar de dejar un «lo estamos mirando» indefinido. Cuando exista una decisión, comprueba que la persona la ha entendido. Si después cambian las fechas propuestas, trata el cambio de forma explícita; no lo escondas en una conversación distinta."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Organizar el trabajo sin mezclarlo con la respuesta",
+          "paragraphs": [
+            "La preparación puede incluir entregas próximas, contactos operativos y asuntos que pueden esperar. No conviertas esa lista en una petición de disponibilidad durante las vacaciones. Decide qué se delega, qué se aplaza y quién recibirá nuevas consultas mientras dure la ausencia, según vuestra organización.",
+            "Ejemplo ficticio: un administrativo solicita varios días y recibe una respuesta favorable. Antes de irse, su responsable revisa con él dos entregas pendientes. Una cambia de responsable y la otra se programa para después. El equipo no interpreta el silencio sobre esas tareas como una cancelación de la aprobación ni como una obligación de atenderlas desde fuera."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para que cada conversación deje una respuesta",
+          "paragraphs": [
+            "Puedes usar la hoja CSV como seguimiento de los pasos, sin incluir motivos personales de la ausencia. La cobertura se refiere aquí a tareas y contactos, no a buscar sustitutos ni a asignar turnos automáticamente."
+          ],
+          "bullets": [
+            "Identificar las fechas solicitadas y confirmar su recepción.",
+            "Nombrar a quien comunica la decisión por el canal acordado.",
+            "Distinguir una respuesta pendiente de una decisión ya comunicada.",
+            "Revisar entregas, consultas y asuntos que pueden aplazarse.",
+            "Acordar quién asume cada tarea que no puede esperar.",
+            "Confirmar que el equipo conoce el contacto operativo durante la ausencia."
+          ]
+        },
+        {
+          "heading": "Preguntas para detectar malentendidos",
+          "paragraphs": [
+            "¿La persona sabe si su petición está pendiente o resuelta? ¿Dónde consulta la respuesta? ¿Quién atiende una consulta sobre una entrega? ¿Qué ocurre si se proponen otras fechas? ¿Estamos organizando tareas o pidiendo disponibilidad encubierta? Responde por separado y evita que una misma casilla signifique cosas diferentes para administración y plantilla.",
+            "La web de FichaRA presenta solicitudes de vacaciones y permisos con aprobación por parte de la empresa.[1] Puedes solicitar una demo para observar ese recorrido con fechas ficticias y preguntar cómo consultar su estado. La preparación de tareas que propone este artículo es un acuerdo organizativo; no se atribuye a FichaRA una asignación automática de cobertura."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Cómo organizar una sustitución en una empresa de limpieza",
+          "url": "https://fichara.com/blog/organizar-sustituciones-empresa-limpieza/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-vacaciones-decision-tareas.csv",
+        "rows": [
+          [
+            "Comprobación",
+            "Responsable",
+            "Estado",
+            "Próxima acción"
+          ],
+          [
+            "Fechas de la solicitud identificadas",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Recepción confirmada sin presuponer aprobación",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Decisión comunicada y entendida",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Entregas y tareas revisadas",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Tareas delegadas o aplazadas identificadas",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Contacto operativo comunicado al equipo",
+            "",
+            "Pendiente",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "relevo-encargados-servicios-pendientes-decisiones",
+      "title": "Relevo entre encargados de servicios: cómo entregar pendientes y decisiones",
+      "description": "Prepara un relevo de coordinación con asuntos abiertos, decisiones pendientes y confirmación de recepción, sin rehacer todo el historial del servicio.",
+      "category": "Empresas de servicios",
+      "status": "ready",
+      "intro": [
+        "Cuando cambia la persona que coordina un servicio, un listado de mensajes reenviados puede dejar las mismas dudas que había antes. El nuevo encargado necesita distinguir qué sigue vigente, qué se ha resuelto y qué decisión debe tomar. No necesita reconstruir todas las conversaciones desde el principio.",
+        "Esta propuesta se centra en el relevo de coordinación, no en cubrir la ausencia de un operario. Puede servir para un cambio de encargado, una rotación interna o una entrega temporal. Es una forma de ordenar información que el equipo puede adaptar sin sustituir sus instrucciones técnicas o de seguridad."
+      ],
+      "sections": [
+        {
+          "heading": "Entregar una situación actual, no una cronología completa",
+          "paragraphs": [
+            "Empieza por el servicio, el periodo del relevo y la persona que recibe la coordinación. Describe los asuntos abiertos con una frase que permita actuar: qué falta, quién puede aclararlo y cuál es el próximo paso. Deja el historial como referencia cuando resulte necesario, sin copiarlo entero en el resumen.",
+            "Separa información confirmada, aviso por contrastar y decisión pendiente. Si un cliente ha planteado un cambio todavía no aceptado, no lo presentes como instrucción vigente. Anota también los límites de decisión del nuevo encargado: qué puede resolver y qué necesita consultar según el criterio interno acordado."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Hacer una entrega que permita preguntar",
+          "paragraphs": [
+            "Propón una conversación breve sobre los asuntos que no se entiendan solo leyendo. La persona que recibe puede explicar qué haría a continuación en cada caso. Si las respuestas difieren de lo previsto, aclara el criterio antes de dar por terminado el relevo y actualiza la nota correspondiente.",
+            "Ejemplo ficticio: una empresa de mantenimiento cambia el encargado de varios centros. En uno figura «material pendiente». Al preguntar, descubren que no falta pedirlo: falta confirmar dónde se entregará. El relevo deja un contacto y una acción concreta. No convierte el comentario antiguo en un nuevo pedido ni presupone que alguien ya lo ha resuelto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para entregar la coordinación",
+          "paragraphs": [
+            "La hoja CSV puede recoger referencias de asuntos, responsables y acciones. Conserva los detalles de acceso en el canal adecuado; no incluyas contraseñas, códigos o información personal innecesaria en un resumen que vaya a circular."
+          ],
+          "bullets": [
+            "Identificar servicios, periodo y persona que recibe el relevo.",
+            "Separar asuntos abiertos de información que ya no está vigente.",
+            "Indicar qué datos están confirmados y cuáles requieren consulta.",
+            "Dejar una acción concreta y un interlocutor para cada pendiente.",
+            "Aclarar qué decisiones necesitan autorización interna.",
+            "Pedir confirmación de recepción y resolver las dudas de interpretación."
+          ]
+        },
+        {
+          "heading": "Preguntas para comprobar que el relevo está entendido",
+          "paragraphs": [
+            "¿Qué asunto necesita una acción primero? ¿Quién está esperando una respuesta nuestra? ¿Qué cambio sigue siendo solo una propuesta? ¿Dónde están las instrucciones vigentes? ¿Cuándo termina la responsabilidad temporal? Una confirmación de lectura no responde necesariamente a estas preguntas: utiliza las respuestas para detectar lo que todavía necesita explicación.",
+            "FichaRA publica la imputación de horas y gastos a órdenes de trabajo o clientes.[1] Si esa información forma parte de vuestra coordinación, puedes solicitar una demo para consultar un caso ficticio. El resumen de relevo aquí propuesto es un método del equipo; no se afirma que la herramienta genere actas, transfiera responsabilidades o envíe recordatorios de estos pendientes."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Cómo organizar una sustitución en una empresa de limpieza",
+          "url": "https://fichara.com/blog/organizar-sustituciones-empresa-limpieza/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-relevo-encargados-servicios.csv",
+        "rows": [
+          [
+            "Asunto del relevo",
+            "Información por confirmar",
+            "Responsable",
+            "Estado",
+            "Próxima acción"
+          ],
+          [
+            "Servicios y periodo",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Instrucciones vigentes",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Consultas pendientes de respuesta",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Decisiones que necesitan autorización",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Contactos operativos",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Recepción y dudas del relevo",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "preparar-documentacion-mensual-asesoria",
+      "title": "Qué revisar antes de enviar la documentación mensual a la asesoría",
+      "description": "Una lista organizativa para acordar el contenido del envío mensual, separar dudas de datos confirmados y comprobar que la asesoría lo ha recibido.",
+      "category": "Administración",
+      "status": "ready",
+      "intro": [
+        "Antes de enviar una carpeta mensual a la asesoría, conviene saber qué espera recibir y qué preguntas siguen abiertas. Adjuntar más archivos no aclara necesariamente el periodo, la versión o el significado de una cifra. Esta guía propone preparar un envío que pueda entenderse sin adivinar su contenido.",
+        "No es una lista de obligaciones documentales ni una explicación de cómo calcular nóminas. Acuerda con la asesoría el alcance, el formato y el calendario que correspondan a vuestra relación. La propuesta trata de organizar esa entrega, dejando a cada profesional las comprobaciones que le competen."
+      ],
+      "sections": [
+        {
+          "heading": "Acordar primero qué entra en el envío",
+          "paragraphs": [
+            "Pide una relación concreta de información necesaria y distingue los datos habituales de las novedades del mes. Identifica el periodo de cada elemento. Si un archivo agrupa varias fechas, aclara qué parte debe revisarse en esta entrega para no presentar de nuevo información que ya se trató.",
+            "Define quién prepara, quién aclara dudas y quién realiza el envío. Puede ser la misma persona, pero conviene saberlo. Utiliza nombres de archivo comprensibles y un criterio de versión. Si sustituyes un documento, explica qué reemplaza y qué ha cambiado, en vez de añadir otro «definitivo» sin contexto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Separar lo confirmado de lo que necesita consulta",
+          "paragraphs": [
+            "Prepara una nota breve de cuestiones abiertas: referencia, pregunta y persona que puede responder. No completes un dato porque parezca parecido al del mes anterior. Si falta una explicación, conserva la duda y acuerda cómo tratarla con la asesoría; no presentes una estimación como un hecho confirmado.",
+            "Ejemplo ficticio: una empresa de instalaciones prepara su entrega y encuentra una anotación sin fecha. Administración pregunta a quien la aportó y, mientras espera, la incluye en la relación de dudas. Cuando recibe la aclaración, identifica la versión corregida y comunica el cambio. El ejemplo describe un método de trabajo, no una automatización del programa."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist del envío mensual",
+          "paragraphs": [
+            "Utiliza el CSV como índice de comprobaciones, no como contenedor de documentos personales. Elige el canal de entrega acordado y confirma a qué destinatario corresponde antes de adjuntar archivos. Un envío realizado y un envío recibido son pasos distintos."
+          ],
+          "bullets": [
+            "Confirmar con la asesoría el contenido y periodo de la entrega.",
+            "Identificar archivos y versiones que deben revisarse.",
+            "Separar novedades del mes de información ya comunicada.",
+            "Relacionar dudas con su responsable de aclaración.",
+            "Comprobar destinatario, canal y archivos adjuntos.",
+            "Registrar recepción, consultas posteriores y sustituciones de versión."
+          ]
+        },
+        {
+          "heading": "Preguntas para cerrar la entrega sin cerrar las dudas en falso",
+          "paragraphs": [
+            "¿La asesoría sabe qué archivo sustituye al anterior? ¿Puede identificar lo pendiente sin revisar todos los mensajes? ¿Quién responde si necesita una aclaración? ¿Qué elemento se ha enviado por otro canal? ¿Tenemos constancia de recepción? Acordar estas respuestas puede ser más útil que multiplicar copias de una misma carpeta.",
+            "La web de FichaRA anuncia un resumen mensual de saldo por trabajador con horas extra, festivos y gastos.[1] Si quieres valorarlo, puedes solicitar una demo y contrastar su contenido con la lista de tu asesoría. No presupongas que incluye toda la jornada, confecciona nóminas o se integra con su software. Este artículo no atribuye envíos automáticos a la herramienta."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Qué llevar a una demo de una app de control horario: checklist del comprador",
+          "url": "https://fichara.com/blog/checklist-comprador-demo-app-control-horario/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-documentacion-mensual-asesoria.csv",
+        "rows": [
+          [
+            "Comprobación",
+            "Periodo o versión",
+            "Responsable",
+            "Estado",
+            "Próxima acción"
+          ],
+          [
+            "Contenido acordado con asesoría",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Archivos identificados y sin duplicados",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Novedades separadas de lo ya comunicado",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Dudas con persona de contacto",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Destinatario y canal comprobados",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Recepción confirmada",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Cambios de versión comunicados",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "prueba-piloto-herramienta-fichaje-equipo",
+      "title": "Cómo organizar una prueba piloto de fichaje antes de cambiar de herramienta",
+      "description": "Delimita una prueba piloto con tareas observables, dudas y criterio de salida, sin confundir una demostración con el uso cotidiano del equipo.",
+      "category": "Organización de pruebas",
+      "status": "ready",
+      "intro": [
+        "Ver una demostración y utilizar una herramienta durante el trabajo son experiencias distintas. Una prueba piloto permite observar instrucciones confusas, dudas de uso y tareas que siguen necesitando otro soporte. Para que sirva, conviene acordar qué se prueba y qué decisión se tomará con lo aprendido.",
+        "Esta propuesta comienza después de la demo: organiza la ejecución y la evaluación, no la selección de proveedores. No presupone pruebas gratuitas, prestaciones contratadas ni disponibilidad de un entorno específico. Antes de empezar, confirma las condiciones y evita sustituir un registro que necesitéis mantener por una prueba no validada."
+      ],
+      "sections": [
+        {
+          "heading": "Acotar el ensayo y proteger el funcionamiento habitual",
+          "paragraphs": [
+            "Elige un grupo pequeño que represente situaciones diferentes: quien trabaja en un centro fijo, quien se desplaza o quien revisa información. Define un inicio, un final y una persona que recoja dudas. Acuerda qué soporte conserva la información operativa de referencia y cómo se evitarán contradicciones durante el ensayo.",
+            "Empieza con datos ficticios en un entorno adecuado si está disponible y acordado. Si después se plantea utilizar datos reales, concreta antes las condiciones, los accesos y el tratamiento correspondiente. No copies el historial completo de la plantilla solo para averiguar si una pantalla se entiende."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Observar tareas, no pedir una impresión general",
+          "paragraphs": [
+            "Prepara unas pocas tareas verificables: encontrar el punto de entrada, registrar una operación de prueba, localizar su resultado y explicar cómo pedir ayuda. Anota si se completaron, dónde hubo dudas y qué intervención fue necesaria. «Parece sencillo» no permite saber qué parte del recorrido sigue sin resolverse.",
+            "Ejemplo ficticio: una empresa prueba un recorrido con tres perfiles inventados. Dos completan la consulta y el tercero llega a una pantalla distinta de la prevista. El responsable registra el paso exacto y pregunta si se trata de una configuración o de una limitación. No descarta el problema porque los otros dos hayan terminado."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para ejecutar y cerrar el piloto",
+          "paragraphs": [
+            "En el CSV, una fila puede representar cada tarea probada. Reserva una columna para la siguiente acción: repetir con instrucciones corregidas no equivale a dar por resuelto un problema que todavía no se ha comprobado."
+          ],
+          "bullets": [
+            "Confirmar condiciones, entorno y alcance de la prueba.",
+            "Elegir perfiles representativos y tareas concretas.",
+            "Identificar el soporte operativo de referencia durante el ensayo.",
+            "Registrar pasos, dudas y ayuda necesaria sin atribuir ahorros.",
+            "Repetir los casos que dependían de una aclaración o configuración.",
+            "Decidir si continuar, ampliar la prueba o detenerla, explicando por qué."
+          ]
+        },
+        {
+          "heading": "Preguntas para decidir con evidencias del ensayo",
+          "paragraphs": [
+            "¿Quién no pudo completar una tarea? ¿Qué dependencia queda fuera de lo probado? ¿La siguiente comprobación tiene responsable? ¿Podemos describir el problema para que otra persona lo reproduzca? ¿Qué pasará con los datos del ensayo al terminar? Conserva los límites de la prueba junto a sus resultados: un caso satisfactorio no valida todos los usos posibles.",
+            "La web de FichaRA presenta fichaje desde móvil u ordenador y consulta de fichajes en el portal.[1] Puedes solicitar una demo para concretar qué recorrido tendría sentido probar después. Si se acuerda un piloto, valora únicamente lo observado bajo esas condiciones y deja por escrito lo que no se haya podido comprobar."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Qué llevar a una demo de una app de control horario: checklist del comprador",
+          "url": "https://fichara.com/blog/checklist-comprador-demo-app-control-horario/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-prueba-piloto-fichaje.csv",
+        "rows": [
+          [
+            "Tarea o comprobación",
+            "Perfil de prueba",
+            "Resultado observado",
+            "Responsable",
+            "Próxima acción"
+          ],
+          [
+            "Condiciones y entorno confirmados",
+            "",
+            "Pendiente",
+            "",
+            ""
+          ],
+          [
+            "Soporte operativo de referencia identificado",
+            "",
+            "Pendiente",
+            "",
+            ""
+          ],
+          [
+            "Localizar entrada y completar operación",
+            "",
+            "Pendiente",
+            "",
+            ""
+          ],
+          [
+            "Consultar resultado de la operación",
+            "",
+            "Pendiente",
+            "",
+            ""
+          ],
+          [
+            "Explicar cómo pedir ayuda",
+            "",
+            "Pendiente",
+            "",
+            ""
+          ],
+          [
+            "Repetir casos pendientes",
+            "",
+            "Pendiente",
+            "",
+            ""
+          ],
+          [
+            "Decidir continuidad y destino de datos de prueba",
+            "",
+            "Pendiente",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "organizar-acceso-documentos-equipo",
+      "title": "Quién necesita ver qué documentos: una propuesta para ordenar el acceso del equipo",
+      "description": "Relaciona documentos con tareas y personas, revisa carpetas y cambios de puesto y prepara preguntas sobre accesos sin dar garantías legales.",
+      "category": "Gestión documental",
+      "status": "ready",
+      "intro": [
+        "Compartir una carpeta con todo el equipo puede parecer cómodo, pero no explica quién necesita cada documento ni para qué. Antes de repartir enlaces, conviene relacionar la información con las tareas. Esa conversación permite detectar tanto documentos que faltan como copias que circulan sin una finalidad clara.",
+        "Esta propuesta es organizativa. No determina permisos legales, plazos de conservación ni garantías de protección de datos. Para esas decisiones, consulta el criterio profesional que corresponda. Aquí se plantea una forma de preparar el inventario y formular preguntas concretas sobre el acceso, sin sustituir esa revisión."
+      ],
+      "sections": [
+        {
+          "heading": "Empezar por las tareas, no por una carpeta general",
+          "paragraphs": [
+            "Anota los tipos de documento que utilizáis y la tarea para la que sirve cada uno. Después identifica quién lo prepara, quién lo consulta y quién mantiene la versión vigente. Evita que «administración» o «encargados» sean respuestas demasiado amplias si dentro de esos grupos hay necesidades diferentes.",
+            "Distingue consulta, actualización y envío. Que alguien necesite leer una instrucción no significa que deba modificarla o reenviar todos sus anexos. Este reparto describe necesidades internas; después tendrás que comprobar qué puede configurarse realmente en cada soporte y qué limitaciones siguen existiendo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Revisar cambios de puesto y copias dispersas",
+          "paragraphs": [
+            "Propón revisar el mapa cuando cambie una responsabilidad o se cree una carpeta nueva. Comprueba el acceso efectivo, no solo el nombre del grupo. Si una persona deja de gestionar un asunto, pregunta qué información sigue necesitando y quién asume ahora la actualización. No resuelvas la transición compartiendo una contraseña.",
+            "Ejemplo ficticio: una encargada recibe una instrucción de servicio mediante una carpeta que también contiene documentos administrativos ajenos a su tarea. El equipo identifica dónde debe consultarse la instrucción y revisa cómo separar el contenido. No da el problema por resuelto hasta comprobar desde el acceso de prueba qué puede verse realmente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para preparar un mapa de acceso",
+          "paragraphs": [
+            "La hoja CSV puede contener tipos de documento y funciones del equipo, sin nombres ni contenido sensible. Es una lista para organizar preguntas y comprobaciones: no acredita que un sistema cumpla requisitos legales ni que sus permisos estén bien configurados."
+          ],
+          "bullets": [
+            "Identificar tipo de documento y tarea que necesita apoyarlo.",
+            "Separar quién prepara, consulta, actualiza y envía.",
+            "Localizar la referencia de la versión vigente.",
+            "Revisar carpetas heredadas y enlaces compartidos anteriormente.",
+            "Comprobar el acceso efectivo con una cuenta de prueba adecuada.",
+            "Anotar límites del soporte y acordar quién resuelve cada duda."
+          ]
+        },
+        {
+          "heading": "Preguntas para no confundir intención con configuración",
+          "paragraphs": [
+            "¿Qué documento necesita esta persona para su tarea? ¿Puede consultar más información de la prevista? ¿Quién actualiza la versión de referencia? ¿Cómo se revisará un cambio de puesto? ¿Qué ocurre con copias ya descargadas? Un mapa aclara la intención del equipo, pero no demuestra por sí solo que los accesos reales coincidan con ella.",
+            "FichaRA publica la carga de documentos y su descarga por el empleado desde su portal.[1] Puedes solicitar una demo con documentos ficticios y preguntar qué puede ver y hacer cada perfil. No atribuyas a la herramienta permisos granulares, restricciones de reenvío o garantías legales que no hayas contrastado; registra las respuestas y sus límites antes de decidir."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Qué llevar a una demo de una app de control horario: checklist del comprador",
+          "url": "https://fichara.com/blog/checklist-comprador-demo-app-control-horario/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-acceso-documentos-equipo.csv",
+        "rows": [
+          [
+            "Tipo de documento",
+            "Tarea que lo necesita",
+            "Función que consulta",
+            "Función que actualiza",
+            "Comprobación pendiente"
+          ],
+          [
+            "Instrucción de servicio",
+            "Por definir",
+            "Por definir",
+            "Por definir",
+            "Comprobar acceso efectivo"
+          ],
+          [
+            "Procedimiento interno",
+            "Por definir",
+            "Por definir",
+            "Por definir",
+            "Localizar versión vigente"
+          ],
+          [
+            "Documento individual",
+            "Por definir",
+            "Por definir",
+            "Por definir",
+            "Revisar alcance del acceso"
+          ],
+          [
+            "Carpeta heredada",
+            "Por definir",
+            "Por definir",
+            "Por definir",
+            "Revisar enlaces anteriores"
+          ],
+          [
+            "Cambio de responsabilidad",
+            "Por definir",
+            "Por definir",
+            "Por definir",
+            "Comprobar transición"
+          ],
+          [
+            "Límite del soporte",
+            "Por definir",
+            "Por definir",
+            "Por definir",
+            "Acordar alternativa"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "revisar-pendientes-taller-planificar-semana",
+      "title": "Pendientes del taller: qué revisar antes de asignar el trabajo de la semana",
+      "description": "Ordena trabajos pendientes del taller según bloqueos, información y capacidad disponible antes de asignarlos, sin confundir revisión con cierre de órdenes.",
+      "category": "Talleres",
+      "status": "ready",
+      "intro": [
+        "Tener varias reparaciones abiertas no significa que todas puedan empezar el lunes. Puede faltar una confirmación, un material o una aclaración técnica. Antes de repartir nombres en la planificación, conviene separar el trabajo listo para avanzar del que todavía depende de algo.",
+        "Esta propuesta trata de la preparación semanal del trabajo pendiente, no del cierre de órdenes ni de la validación técnica de una reparación. Los criterios de seguridad, las condiciones del taller y las decisiones técnicas siguen su propio procedimiento. La lista ayuda a formular preguntas antes de asignar, sin prometer una planificación perfecta."
+      ],
+      "sections": [
+        {
+          "heading": "Convertir cada pendiente en una próxima acción",
+          "paragraphs": [
+            "Reúne las referencias de los trabajos abiertos y resume qué falta para que cada uno avance. «Seguir con el vehículo» es demasiado amplio si nadie sabe cuál es el siguiente paso. Distingue información pendiente, material por confirmar y tarea preparada para asignación, usando etiquetas internas que vuestro equipo entienda.",
+            "Para cada bloqueo, identifica quién puede resolverlo y qué respuesta necesitas. Si una pieza está solicitada pero no tiene entrega confirmada, conserva esa incertidumbre en la revisión. No ocupes una franja como si estuviera disponible solo porque alguien espera recibirla; prepara una alternativa que pueda ejecutarse si sigue pendiente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Contrastar la propuesta con la capacidad real",
+          "paragraphs": [
+            "Antes de asignar, revisa presencia prevista del equipo, preparación necesaria y recursos compartidos. Una persona libre en una cuadrícula no implica que pueda realizar cualquier intervención. Pregunta también si hay una entrega comprometida o un recurso que condicione varios trabajos, sin sustituir la valoración del responsable técnico.",
+            "Ejemplo ficticio: un taller tiene dos reparaciones pendientes que necesitan el mismo equipo. Una puede avanzar con una comprobación previa; la otra depende de una pieza cuya llegada no se ha confirmado. El encargado prepara una secuencia provisional y deja una alternativa. No presenta ambas reparaciones como listas ni convierte la previsión en una promesa al cliente."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist antes de repartir la semana",
+          "paragraphs": [
+            "Puedes utilizar una fila por trabajo en el CSV y repetirla para los bloqueos que necesiten responsables distintos. La hoja no calcula duraciones ni decide prioridades: recoge la información que el taller quiere contrastar antes de asignar."
+          ],
+          "bullets": [
+            "Identificar trabajos abiertos y siguiente acción de cada uno.",
+            "Separar tareas listas de bloqueos todavía sin resolver.",
+            "Confirmar información, materiales y recursos necesarios.",
+            "Contrastar disponibilidad y preparación con el responsable correspondiente.",
+            "Revisar entregas comprometidas y dependencias entre trabajos.",
+            "Dejar una alternativa y un momento de revisión para lo provisional."
+          ]
+        },
+        {
+          "heading": "Preguntas para una asignación que admita cambios",
+          "paragraphs": [
+            "¿Qué trabajo puede avanzar si no llega la pieza? ¿Qué bloqueo tiene interlocutor pero todavía no tiene respuesta? ¿Hay dos tareas que necesitan el mismo recurso? ¿Quién comunica un cambio que afecta a una entrega? ¿Qué asignación sigue siendo provisional? Resolver estas preguntas hace explícita la incertidumbre, en lugar de ocultarla bajo un calendario lleno.",
+            "FichaRA presenta la imputación de horas y gastos a órdenes de trabajo o clientes.[1] Si quieres consultar esa información como apoyo, puedes solicitar una demo con trabajos ficticios. No se presupone que planifique el taller, reserve equipos, controle existencias o asigne técnicos: esas necesidades deben preguntarse por separado y no forman parte de esta propuesta de revisión."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "title": "Funciones publicadas de FichaRA",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "title": "Qué revisar en una orden de reparación antes de cerrarla en el taller",
+          "url": "https://fichara.com/blog/revisar-orden-reparacion-antes-cierre-taller/"
+        }
+      ],
+      "worksheet": {
+        "filename": "lista-pendientes-taller-semana.csv",
+        "rows": [
+          [
+            "Referencia de trabajo",
+            "Siguiente acción",
+            "Bloqueo por resolver",
+            "Responsable",
+            "Estado",
+            "Alternativa o revisión"
+          ],
+          [
+            "Trabajo 1",
+            "Identificar siguiente paso",
+            "Por comprobar",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Trabajo 1",
+            "Confirmar información necesaria",
+            "Por comprobar",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Trabajo 1",
+            "Confirmar materiales",
+            "Por comprobar",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Trabajo 1",
+            "Contrastar recursos compartidos",
+            "Por comprobar",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Trabajo 1",
+            "Revisar disponibilidad y preparación",
+            "Por comprobar",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Trabajo 1",
+            "Confirmar asignación o alternativa",
+            "Por comprobar",
+            "",
+            "Pendiente",
+            ""
+          ]
+        ]
+      }
     }
   ]
 }
