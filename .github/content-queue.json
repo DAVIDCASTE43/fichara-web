@@ -457,7 +457,7 @@
       "title": "Cómo preparar la incorporación de un empleado durante sus primeros días",
       "description": "Organiza contactos, instrucciones y comprobaciones para una incorporación: qué preparar, qué explicar y cómo recoger dudas durante la primera semana.",
       "category": "Organización del equipo",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "La incorporación de una persona no se resuelve entregando una contraseña. También necesita saber dónde empieza su trabajo, a quién preguntar y cómo comunicar algo que no entiende. Una lista breve puede ayudar a distinguir lo preparado de lo que solo se ha dado por supuesto.",
         "Esta es una propuesta de acogida organizativa, no una relación de trámites laborales ni de obligaciones. Puedes adaptarla al puesto y al tamaño del equipo. Su alcance es el comienzo del trabajo cotidiano: contactos, instrucciones, acceso a información y seguimiento de dudas."
@@ -560,7 +560,8 @@
             ""
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-03"
     },
     {
       "slug": "revision-semanal-incidencias-fichaje",

@@ -57,3 +57,5 @@ Datos clave:
 - [Cómo organizar una sustitución en una empresa de limpieza](https://fichara.com/blog/organizar-sustituciones-empresa-limpieza/): Una propuesta para coordinar sustituciones de limpieza: disponibilidad, acceso al centro, instrucciones, confirmación y revisión posterior.
 
 - [Qué llevar a una demo de una app de control horario: checklist del comprador](https://fichara.com/blog/checklist-comprador-demo-app-control-horario/): Prepara una demo con casos ficticios, preguntas concretas y criterios de decisión para comprobar si una app encaja en tu empresa.
+
+- [Cómo preparar la incorporación de un empleado durante sus primeros días](https://fichara.com/blog/preparar-incorporacion-empleado-primeros-dias/): Organiza contactos, instrucciones y comprobaciones para una incorporación: qué preparar, qué explicar y cómo recoger dudas durante la primera semana.
