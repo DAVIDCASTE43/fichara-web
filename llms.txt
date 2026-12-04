@@ -59,3 +59,5 @@ Datos clave:
 - [Qué llevar a una demo de una app de control horario: checklist del comprador](https://fichara.com/blog/checklist-comprador-demo-app-control-horario/): Prepara una demo con casos ficticios, preguntas concretas y criterios de decisión para comprobar si una app encaja en tu empresa.
 
 - [Cómo preparar la incorporación de un empleado durante sus primeros días](https://fichara.com/blog/preparar-incorporacion-empleado-primeros-dias/): Organiza contactos, instrucciones y comprobaciones para una incorporación: qué preparar, qué explicar y cómo recoger dudas durante la primera semana.
+
+- [Revisión semanal de incidencias de fichaje: qué preguntar antes de corregir](https://fichara.com/blog/revision-semanal-incidencias-fichaje/): Propón una revisión semanal de incidencias con datos por confirmar, responsables y próximos pasos, sin rellenar huecos ni forzar coincidencias.

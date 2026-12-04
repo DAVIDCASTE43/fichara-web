@@ -568,7 +568,7 @@
       "title": "Revisión semanal de incidencias de fichaje: qué preguntar antes de corregir",
       "description": "Propón una revisión semanal de incidencias con datos por confirmar, responsables y próximos pasos, sin rellenar huecos ni forzar coincidencias.",
       "category": "Control horario",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "Una salida sin registrar y una entrada que no encaja con lo previsto no explican por sí solas qué ocurrió. Antes de modificar nada, conviene reunir contexto y escuchar a quien puede aclararlo. El objetivo de esta propuesta es ordenar la revisión, no hacer que todos los registros parezcan iguales.",
         "Puedes reservar una revisión semanal si encaja con vuestro funcionamiento. Esa frecuencia es una elección organizativa, no un plazo legal ni una recomendación para dejar sin atender un problema urgente. Mantén un canal para comunicar incidencias cuando aparezcan y utiliza la reunión para resolver lo pendiente."
@@ -678,7 +678,8 @@
             ""
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-04"
     },
     {
       "slug": "vacaciones-solicitud-aprobacion-cobertura",
