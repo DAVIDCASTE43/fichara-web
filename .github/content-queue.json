@@ -1396,6 +1396,802 @@
           ]
         ]
       }
+    },
+    {
+      "slug": "cuadrante-borrador-publicar-mes-fichara",
+      "title": "Cuadrante de FichaRA: revisar el borrador antes de publicar el mes",
+      "description": "Prepara centros y turnos, revisa cobertura y distingue borrador de mes publicado en el módulo opcional Cuadrante de FichaRA.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "El Cuadrante de turnos es un módulo opcional de FichaRA que se activa por empresa. Permite preparar la distribución mensual antes de mostrarla a los trabajadores. La distinción decisiva es esta: rellenar casillas no publica el calendario. Todo sigue en borrador hasta que el administrador pulsa Publicar mes.",
+        "Esta guía se centra en revisar esa preparación y decidir cuándo hacerla visible. El cuadrante no publica por su cuenta ni garantiza que una distribución sea correcta. La hoja CSV adjunta es una ayuda organizativa para comprobar el mes, no un archivo que se importe en la aplicación."
+      ],
+      "sections": [
+        {
+          "heading": "Preparar centros, turnos y asignaciones",
+          "paragraphs": [
+            "En la pestaña Cuadrante, el administrador crea centros y define los turnos de cada centro con nombre, código, horas, color y mínimo de personas. También asigna a cada trabajador a los centros donde trabaja. Esa preparación permite revisar la planificación dentro del centro correspondiente, sin confundir equipos distintos.",
+            "Cada trabajador tiene un único turno por día. Descanso representa un día libre; una casilla sin asignar no expresa lo mismo. Para rellenar el mes, elige un turno y pulsa o arrastra sobre las casillas. Borrar deja la casilla sin asignar: no debe interpretarse como una asignación de descanso."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Revisar el borrador con las vistas disponibles",
+          "paragraphs": [
+            "El cuadrante dispone de vista por trabajador y por turno, impresión, alerta de cobertura mínima y notas por mes. Contrasta ambas vistas antes de publicar: una ayuda a recorrer la secuencia individual y la otra a comprobar cómo queda distribuido el servicio. Las alertas no sustituyen esa lectura.",
+            "Si utilizas rotaciones, recuerda su alcance: una rotación activa genera los meses siguientes rellenando huecos y sin tocar lo colocado a mano. Detectar rotación puede reconocer patrones y desfases a partir de un mes rellenado. Generar asignaciones y publicar son operaciones diferentes; que el siguiente mes tenga contenido no significa que la plantilla lo vea."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist antes de pulsar Publicar mes",
+          "paragraphs": [
+            "Utiliza una fila por centro y mes en el CSV. Las columnas separan asignaciones, cobertura y decisión de publicación para que una comprobación pendiente no quede escondida detrás de un calendario aparentemente completo."
+          ],
+          "bullets": [
+            "Confirmar que cada trabajador está asignado al centro adecuado.",
+            "Revisar turnos, días de descanso y casillas todavía vacías.",
+            "Consultar la distribución por trabajador y por turno.",
+            "Revisar las alertas de cobertura mínima y las notas del mes.",
+            "Comprobar el resultado de cualquier rotación o importación utilizada.",
+            "Publicar el mes solo después de revisar la propuesta completa."
+          ]
+        },
+        {
+          "heading": "Qué cambia después de publicar",
+          "paragraphs": [
+            "Los trabajadores ven sus turnos en Mi cuadrante únicamente para los meses publicados. Después de pulsar Publicar mes, los cambios posteriores se ven al momento. Por tanto, no trates una modificación de un mes ya publicado como si fuera otro borrador invisible: revisa qué estás cambiando antes de hacerlo.",
+            "El cuadrante no impone el descanso mínimo entre jornadas ni el descanso semanal. Puede avisar, pero la revisión corresponde a la empresa. Si la duda afecta a las condiciones de trabajo aplicables, consúltala con vuestra asesoría. El objetivo de esta comprobación es publicar una planificación revisada, no atribuir al calendario una garantía legal."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Organizar sustituciones en una empresa de limpieza",
+          "title": "Organizar sustituciones en una empresa de limpieza",
+          "url": "https://fichara.com/blog/organizar-sustituciones-empresa-limpieza/"
+        }
+      ],
+      "worksheet": {
+        "filename": "cuadrante-borrador-publicar-mes-fichara.csv",
+        "rows": [
+          [
+            "Centro",
+            "Mes",
+            "Asignaciones revisadas",
+            "Cobertura revisada",
+            "Notas revisadas",
+            "Decisión de publicación"
+          ],
+          [
+            "Centro de referencia",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "Pendiente",
+            "Sin decidir"
+          ],
+          [
+            "Otro centro",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "Pendiente",
+            "Sin decidir"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "importar-excel-cuadrante-confirmar-sin-sobrescribir",
+      "title": "Importar un Excel al cuadrante de FichaRA sin sustituir asignaciones por error",
+      "description": "Revisa formato, centro y correspondencias antes de confirmar la importación de un cuadrante .xlsx en el módulo opcional de FichaRA.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "La importación de Excel pertenece al módulo opcional Cuadrante de turnos de FichaRA. Sirve para trasladar una planificación desde un archivo .xlsx, con vista previa antes de guardar. Por defecto solo rellena huecos; sustituir lo existente requiere marcar esa opción. Importar tampoco equivale a publicar el mes.",
+        "La revisión importante no termina cuando la aplicación reconoce el archivo. Hay que comprobar qué turno y qué trabajador corresponden a cada fila. El CSV adjunto permite preparar esa comprobación fuera de la aplicación. No es una plantilla de importación ni añade un formato admitido por FichaRA."
+      ],
+      "sections": [
+        {
+          "heading": "Preparar el archivo y el centro de destino",
+          "paragraphs": [
+            "El botón Importar Excel admite archivos .xlsx de hasta 2 MB. Puede leer una cuadrícula por turnos o una hoja con una fila por trabajador. Si el origen está en .xls o en Google Sheets, guárdalo o descárgalo como .xlsx antes de intentar la importación.",
+            "Los trabajadores deben estar ya asignados al centro. Comprueba esa relación antes de revisar las correspondencias del archivo: tener el nombre escrito en una hoja no sustituye la asignación al centro dentro del cuadrante. Mantén también clara la diferencia entre importar turnos previstos e importar fichajes; son contenidos y procesos distintos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comprobar la vista previa sin dar por bueno el parecido",
+          "paragraphs": [
+            "Pulsa Importar Excel en el cuadrante y revisa la vista previa. Esta permite confirmar a qué turno y a qué trabajador corresponde cada fila y cada nombre. La aplicación empareja nombres parecidos, pero esa ayuda no garantiza que la persona propuesta sea la correcta. Confirma la correspondencia por su significado, no solo por su apariencia.",
+            "La importación no guarda nada hasta confirmar. Aprovecha ese momento para revisar las asignaciones que propone y el tratamiento de las casillas ocupadas. Si quieres conservar la planificación existente, no marques sustituir lo existente. Esa opción cambia el alcance de la operación: ya no estás únicamente completando huecos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para confirmar con criterio",
+          "paragraphs": [
+            "Anota en el CSV el formato, el tamaño y las correspondencias pendientes. Una fila puede representar un grupo de turnos o una incidencia de emparejamiento. La columna sobre sustitución deja explícito si se pretende conservar o reemplazar asignaciones existentes."
+          ],
+          "bullets": [
+            "Confirmar que el archivo es .xlsx y no supera 2 MB.",
+            "Comprobar que los trabajadores están asignados al centro.",
+            "Revisar las correspondencias de trabajadores y turnos en la vista previa.",
+            "Decidir expresamente si solo se rellenan huecos o se sustituye lo existente.",
+            "Revisar si interesa guardar las notas del Excel como notas del mes.",
+            "Confirmar la importación y revisar el mes antes de publicarlo."
+          ]
+        },
+        {
+          "heading": "Revisar lo importado antes de extenderlo",
+          "paragraphs": [
+            "Las notas del Excel pueden guardarse como notas del mes. Después de importar también se puede detectar la rotación para completar los meses siguientes. Son posibilidades disponibles, no pasos obligatorios: si solo necesitas trasladar una planificación concreta, revisa primero ese resultado antes de utilizarlo como base de otros meses.",
+            "Todo permanece en borrador hasta pulsar Publicar mes. FichaRA no garantiza que un cuadrante deducido de un Excel sea correcto; el administrador debe revisarlo. Si encuentras una correspondencia dudosa, no la conviertas en un patrón para los meses siguientes. Aclara primero la asignación y separa tres decisiones: importar, extender una rotación y publicar."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Checklist para revisar una herramienta de control horario",
+          "title": "Checklist para revisar una herramienta de control horario",
+          "url": "https://fichara.com/blog/checklist-comprador-demo-app-control-horario/"
+        }
+      ],
+      "worksheet": {
+        "filename": "importar-excel-cuadrante-confirmar-sin-sobrescribir.csv",
+        "rows": [
+          [
+            "Archivo de referencia",
+            "Formato y tamaño",
+            "Centro comprobado",
+            "Correspondencia por revisar",
+            "Sustituir existente",
+            "Resultado de revisión"
+          ],
+          [
+            "Cuadrante de origen",
+            "",
+            "Pendiente",
+            "Trabajadores",
+            "No decidido",
+            "Pendiente"
+          ],
+          [
+            "Cuadrante de origen",
+            "",
+            "Pendiente",
+            "Turnos",
+            "No decidido",
+            "Pendiente"
+          ],
+          [
+            "Cuadrante de origen",
+            "",
+            "Pendiente",
+            "Notas del mes",
+            "No decidido",
+            "Pendiente"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "paradas-jornada-tiempo-efectivo-ot-fichara",
+      "title": "Paradas en FichaRA: por qué la jornada y las horas de una OT no coinciden",
+      "description": "Distingue las paradas informativas de la jornada y su descuento del tiempo efectivo de las órdenes de trabajo opcionales en FichaRA.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "Las órdenes de trabajo, u OT, son un módulo opcional de FichaRA. Cuando se utilizan, las paradas se descuentan del tiempo imputado a la OT, pero no reducen las horas de jornada del trabajador. Esa diferencia explica por qué dos informes pueden mostrar totales distintos sin describir necesariamente un error.",
+        "Para interpretar los datos, separa tres conceptos: la jornada registrada, las paradas anotadas y el tiempo efectivo del trabajo al que se imputan las horas. La aplicación los trata de forma diferente. La hoja CSV adjunta ayuda a revisar esas diferencias sin modificar los registros ni decidir cómo debe pagarse una pausa."
+      ],
+      "sections": [
+        {
+          "heading": "Registrar una parada y cerrarla antes de salir",
+          "paragraphs": [
+            "Con una entrada activa, el trabajador dispone de Desayuno, Almuerzo y Otra parada. Pulsa Inicio y después Fin para registrar cada pausa. No hay tipos adicionales: una avería o la falta de material se anota como Otra parada, en lugar de buscar una categoría que la aplicación no ofrece.",
+            "Desayuno se cierra automáticamente a los 40 minutos y Almuerzo a los 125 minutos si el trabajador no los cierra. Otra parada no se cierra sola. No se puede fichar la salida con una pausa abierta: hay que terminarla antes y después registrar la salida. No supongas que todos los tipos tienen el mismo cierre automático."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Leer jornada y tiempo efectivo sin mezclarlos",
+          "paragraphs": [
+            "En Horas, PDF y Excel, la columna Paradas muestra esa información, pero no resta su duración de las horas de jornada. El total del trabajador sigue correspondiendo a la jornada completa. Por eso no conviene reducir manualmente ese total solo para hacerlo coincidir con un informe de OT.",
+            "Con una OT activa, el contador se detiene durante la parada y vuelve a correr al terminarla, sin sumar el tiempo parado. Mientras tanto, Hoy muestra al trabajador En parada y su tipo. Los totales de OT, el reparto por trabajador, el informe mensual y los avisos por horas previstas utilizan ese tiempo efectivo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist cuando aparecen diferencias entre informes",
+          "paragraphs": [
+            "Revisa la misma persona y el mismo periodo antes de comparar. En el CSV, una fila recoge qué total estás mirando y si incorpora o excluye las paradas. Es una hoja de contraste, no un cálculo alternativo de nómina."
+          ],
+          "bullets": [
+            "Confirmar si el dato pertenece a la jornada o a una OT.",
+            "Comprobar persona y periodo de los informes comparados.",
+            "Consultar las paradas registradas y su tipo.",
+            "Revisar si queda una pausa abierta antes de intentar la salida.",
+            "Interpretar los totales de OT como tiempo efectivo sin paradas.",
+            "No descontar otra vez las paradas del total de jornada mostrado."
+          ]
+        },
+        {
+          "heading": "Qué conclusión permite sacar cada total",
+          "paragraphs": [
+            "Si una jornada incluye desayuno y trabajo imputado a una OT, no esperes que ambos totales tengan que coincidir. La diferencia debe revisarse teniendo en cuenta las paradas y el periodo de imputación. No conviertas automáticamente esa diferencia en una ausencia ni en un fichaje incorrecto: primero identifica qué mide cada cifra.",
+            "Que FichaRA no reste las paradas de la jornada describe el funcionamiento de la aplicación; no determina si una pausa se paga o cómo debe tratarse en vuestro caso. Esa cuestión corresponde al convenio y a la asesoría. Para revisar el uso diario basta una instrucción clara: registrar la parada, terminarla y distinguir jornada de tiempo efectivo al consultar los informes."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Parte diario de obra y fichaje sin duplicar datos",
+          "title": "Parte diario de obra y fichaje sin duplicar datos",
+          "url": "https://fichara.com/blog/parte-diario-obra-fichaje-sin-duplicar-datos/"
+        }
+      ],
+      "worksheet": {
+        "filename": "paradas-jornada-tiempo-efectivo-ot-fichara.csv",
+        "rows": [
+          [
+            "Referencia de revisión",
+            "Periodo",
+            "Dato consultado",
+            "Tratamiento de paradas",
+            "Comprobación pendiente"
+          ],
+          [
+            "Revisión de jornada",
+            "",
+            "Horas del trabajador",
+            "No se restan",
+            "Consultar columna Paradas"
+          ],
+          [
+            "Revisión de trabajo",
+            "",
+            "Horas de OT",
+            "Se excluyen",
+            "Contrastar tiempo efectivo"
+          ],
+          [
+            "Revisión de salida",
+            "",
+            "Pausa abierta",
+            "Debe cerrarse",
+            "Comprobar tipo de parada"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "gastos-sin-imputar-asignar-ot-fichara",
+      "title": "Gastos sin imputar en FichaRA: revisar y asignar la OT sin inventarla",
+      "description": "Registra un gasto pendiente aunque no conozcas su OT y revisa la asignación desde gastos sin imputar en el módulo opcional de FichaRA.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "La imputación de gastos a órdenes de trabajo es opcional en FichaRA. Si la empresa utiliza OT y el trabajador no sabe a cuál corresponde un gasto, puede registrarlo sin imputar. El administrador podrá asignarlo después. No hace falta escoger una orden cualquiera para completar el envío.",
+        "Conviene separar dos preguntas: si el gasto está aprobado y a qué trabajo corresponde. El flujo permite revisar ambas cuestiones sin tratarlas como equivalentes. El CSV adjunto organiza las aclaraciones pendientes por referencia de gasto; no sustituye el justificante ni se presenta como un archivo importable en FichaRA."
+      ],
+      "sections": [
+        {
+          "heading": "Registrar el gasto con los datos disponibles",
+          "paragraphs": [
+            "El trabajador entra en Gastos y elige el tipo: dieta, kilometraje, alojamiento, compra, transporte, material, subcontrata u otro. Indica fecha e importe y adjunta el ticket, que puede aportarse como foto o PDF. En dieta y kilometraje, el importe se calcula con las tarifas de la empresa.",
+            "Si trabaja con OT, elige la correspondiente cuando la conoce. Si no la sabe, deja el gasto sin imputar para que administración lo asigne. El gasto queda pendiente hasta su aprobación o rechazo. Mientras está pendiente, el trabajador puede borrarlo; no confundas esa posibilidad con las reglas de corrección de los fichajes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Revisar la imputación y la decisión por separado",
+          "paragraphs": [
+            "En la pestaña Gastos, el administrador puede filtrar por trabajador, mes, año y estado, y aprobar o rechazar con respuesta. El trabajador consulta el estado y la respuesta en su lista. Esos filtros ayudan a delimitar la revisión, pero no demuestran por sí mismos que la OT del gasto sea la adecuada.",
+            "La función Gastos por OT incluye una fila de gastos sin imputar, con informe y asignación de OT. Utilízala para localizar lo que sigue sin destino. Antes de asignar, aclara a qué trabajo corresponde: el hecho de que una orden esté disponible no demuestra que deba recibir ese importe. La aplicación también permite añadir gastos de administración a una OT."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para resolver gastos sin imputar",
+          "paragraphs": [
+            "Utiliza una referencia de gasto en la hoja, sin copiar el contenido del ticket. Las columnas distinguen OT por aclarar, estado del gasto y siguiente consulta. Así puedes seguir una duda de asignación sin presentarla como una aprobación pendiente por el mismo motivo."
+          ],
+          "bullets": [
+            "Identificar el gasto y comprobar su fecha, tipo y justificante.",
+            "Consultar su estado sin deducirlo de la presencia de una OT.",
+            "Localizar los casos pendientes en gastos sin imputar.",
+            "Aclarar el trabajo correspondiente antes de asignar la OT.",
+            "Revisar la respuesta comunicada al trabajador al aprobar o rechazar.",
+            "Consultar el informe adecuado para gastos por OT o saldo del trabajador."
+          ]
+        },
+        {
+          "heading": "Cerrar la revisión sin mezclar informes",
+          "paragraphs": [
+            "Gastos permite exportar a PDF y Excel. Para preparar los importes a abonar, Saldo total por trabajador resume los gastos del mes y año elegidos. El análisis por OT responde a otra pregunta: qué gastos se han imputado a cada trabajo. No intercambies ambos enfoques al explicar una diferencia.",
+            "Por ejemplo, un ticket puede necesitar aclaración sobre la obra a la que corresponde aunque administración ya disponga de fecha e importe. La siguiente acción es resolver esa referencia, no inventar una asignación para vaciar la lista. Revisa después el resultado en el informe correspondiente y deja en la hoja qué consulta sigue abierta. Esta revisión es organizativa y no añade aprobaciones automáticas al producto."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Control de gastos, dietas y kilometraje",
+          "title": "Control de gastos, dietas y kilometraje",
+          "url": "https://fichara.com/blog/control-gastos-dietas-kilometraje-empresa/"
+        }
+      ],
+      "worksheet": {
+        "filename": "gastos-sin-imputar-asignar-ot-fichara.csv",
+        "rows": [
+          [
+            "Referencia de gasto",
+            "Fecha por comprobar",
+            "Estado del gasto",
+            "OT por aclarar",
+            "Consulta pendiente",
+            "Resultado"
+          ],
+          [
+            "Gasto de material",
+            "",
+            "Por consultar",
+            "",
+            "Confirmar trabajo de destino",
+            "Pendiente"
+          ],
+          [
+            "Gasto de transporte",
+            "",
+            "Por consultar",
+            "",
+            "Revisar justificante y destino",
+            "Pendiente"
+          ],
+          [
+            "Gasto de alojamiento",
+            "",
+            "Por consultar",
+            "",
+            "Aclarar imputación",
+            "Pendiente"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "acceso-temporal-lectura-inspeccion-rlt-fichara",
+      "title": "Acceso temporal de consulta para Inspección y RLT en FichaRA",
+      "description": "Conoce el acceso temporal de solo lectura para Inspección y RLT: duración, revocación y alcance, sin compartir credenciales en hojas de trabajo.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "FichaRA dispone de un acceso temporal de solo lectura para la Inspección de Trabajo y la Representación Legal de los Trabajadores, o RLT. Este artículo explica su funcionamiento documentado. No determina cuándo debe concederse acceso, qué documentación corresponde entregar ni si una actuación satisface obligaciones legales.",
+        "La gestión se realiza desde Config. El acceso tiene una duración limitada y puede revocarse. La plantilla CSV adjunta sirve únicamente para organizar comprobaciones de alcance y vigencia; no debe contener códigos, contraseñas ni datos que permitan entrar. Las dudas del caso concreto deben revisarse con la asesoría de la empresa."
+      ],
+      "sections": [
+        {
+          "heading": "Qué permite consultar este acceso",
+          "paragraphs": [
+            "En Config, la opción Acceso Inspector de Trabajo / RLT permite generar un código temporal del tipo correspondiente. Es válido durante 30 días y proporciona acceso de solo lectura. La página de inspección muestra los fichajes y el informe de integridad; no equivale al panel de administración ni permite gestionar la empresa.",
+            "La documentación distingue este acceso temporal de la consulta que cada trabajador puede hacer de sus propios fichajes. No los presentes como el mismo recorrido ni supongas que el acceso de consulta incluye nóminas, documentos o todas las pestañas administrativas. Limita la explicación a los fichajes y al informe de integridad descritos."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Distinguir generación, sustitución y revocación",
+          "paragraphs": [
+            "El administrador puede revocar el acceso en cualquier momento. Además, al generar uno nuevo del mismo tipo, el anterior deja de valer. Son dos hechos diferentes: no hace falta esperar al final del periodo para revocar, y renovar un acceso del mismo tipo no mantiene válido el anterior.",
+            "Antes de generar otro, comprueba qué tipo de acceso estás gestionando y si pretendes sustituir el vigente. No atribuyas a la herramienta un envío automático al destinatario, una renovación automática o un aviso de caducidad: esas acciones no forman parte del funcionamiento aquí documentado. Si falta un detalle para vuestro procedimiento, consúltalo antes de darlo por resuelto."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist de preparación y seguimiento",
+          "paragraphs": [
+            "La hoja propuesta separa la finalidad de la revisión, el tipo de destinatario y la decisión de seguimiento. No reproduce los datos de acceso. Una anotación como pendiente de revocar es una tarea interna, no una confirmación de que la aplicación haya realizado esa acción."
+          ],
+          "bullets": [
+            "Identificar si se gestiona acceso para Inspección o para RLT.",
+            "Confirmar que se necesita consulta, no funciones de administración.",
+            "Tener presente la vigencia de 30 días del acceso generado.",
+            "Revisar si generar otro del mismo tipo sustituirá al anterior.",
+            "Anotar si queda pendiente una decisión de revocación.",
+            "Consultar con la asesoría las dudas sobre alcance u obligaciones del caso."
+          ]
+        },
+        {
+          "heading": "Leer el informe sin convertirlo en una garantía",
+          "paragraphs": [
+            "El informe de integridad forma parte de lo que puede consultarse. En Fichajes, el administrador dispone de Integridad e historial para revisar el estado de la verificación. La existencia del informe no acredita por sí sola que toda la información sea correcta ni sustituye la explicación de las correcciones que puedan aparecer.",
+            "FichaRA está diseñada para facilitar el registro de jornada, pero no garantiza por sí sola el cumplimiento legal ni sustituye a la asesoría laboral. Para organizar una consulta útil, delimita lo que quieres revisar y conserva las preguntas que sigan abiertas. Evita prometer aceptación por parte de una autoridad o dar instrucciones legales sobre un supuesto que la documentación del producto no resuelve."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Consulta sobre inspección y fichajes",
+          "title": "Consulta sobre inspección y fichajes",
+          "url": "https://fichara.com/blog/que-pasa-inspeccion-trabajo-fichajes/"
+        }
+      ],
+      "worksheet": {
+        "filename": "acceso-temporal-lectura-inspeccion-rlt-fichara.csv",
+        "rows": [
+          [
+            "Tipo de destinatario",
+            "Finalidad de consulta",
+            "Vigencia revisada",
+            "Sustitución del anterior",
+            "Decisión de revocación",
+            "Duda para asesoría"
+          ],
+          [
+            "Inspección",
+            "Fichajes e informe de integridad",
+            "Pendiente",
+            "Por revisar",
+            "Por decidir",
+            ""
+          ],
+          [
+            "RLT",
+            "Fichajes e informe de integridad",
+            "Pendiente",
+            "Por revisar",
+            "Por decidir",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "corregir-fichajes-motivo-integridad-historial-fichara",
+      "title": "Corregir fichajes en FichaRA: motivo, aviso e Integridad e historial",
+      "description": "Edita o añade un fichaje con motivo y revisa su historial documentado sin confundir una corrección registrada con una garantía absoluta.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "En FichaRA, los fichajes no se borran: el administrador puede corregirlos editando un registro o añadiendo uno manual. Toda corrección exige un motivo de al menos tres caracteres, queda documentada y avisa al trabajador. Corregir no significa hacer desaparecer el dato anterior ni completar una jornada con lo que simplemente estaba previsto.",
+        "Esta guía describe el recorrido documentado y cómo interpretar Integridad e historial. La plantilla CSV adjunta ayuda a preparar una revisión por referencia de incidencia. No sustituye el historial de la aplicación ni necesita copiar datos personales para organizar qué falta por aclarar."
+      ],
+      "sections": [
+        {
+          "heading": "Revisar el registro antes de intervenir",
+          "paragraphs": [
+            "En la pestaña Fichajes puedes filtrar por fechas y trabajador, consultar los registros y añadir uno manual para corregir olvidos. Si un fichaje está mal, el administrador puede editarlo. Identifica primero qué dato necesita corrección y qué información permite confirmarlo, en vez de asumir que el turno previsto describe exactamente lo ocurrido.",
+            "Hay un caso que conviene reconocer: si se olvida la salida y pasan más de 14 horas, la aplicación cierra la jornada con una salida situada a las ocho horas de la entrada. Lo anota y avisa al trabajador y al administrador. Este puede corregir el fichaje; la salida automática no demuestra por sí misma la hora real de finalización."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Documentar el motivo y comprobar el historial",
+          "paragraphs": [
+            "Al editar o añadir un fichaje manual, introduce un motivo de al menos tres caracteres. Que el texto cumpla esa longitud no hace que explique bien la incidencia: utiliza una explicación que permita entender qué se ha corregido. La corrección se anota en el propio fichaje y en un historial de auditoría.",
+            "El registro conserva el valor anterior, el nuevo, quién realizó el cambio y cuándo. Además, el trabajador recibe un aviso y puede consultar sus propios fichajes. No prometas que ese aviso equivale a su aprobación: la documentación indica notificación de la corrección, no un circuito de aceptación por parte del trabajador."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para revisar una corrección",
+          "paragraphs": [
+            "Utiliza una referencia interna en el CSV y separa el dato por aclarar del resultado de la comprobación. La hoja es un seguimiento de tareas: el motivo exigido y el historial de valores pertenecen a la operación realizada en FichaRA."
+          ],
+          "bullets": [
+            "Localizar trabajador, fecha y registro afectados en Fichajes.",
+            "Contrastar el dato antes de editar o añadir un fichaje manual.",
+            "Escribir un motivo comprensible que cumpla la longitud mínima.",
+            "Revisar el valor anterior y el nuevo en el historial.",
+            "Tener presente que la corrección genera un aviso al trabajador.",
+            "Consultar Integridad e historial y revisar los estados que aparezcan."
+          ]
+        },
+        {
+          "heading": "Interpretar Correcto, cambios documentados y Alertas",
+          "paragraphs": [
+            "El botón Integridad e historial, en Fichajes, muestra el estado de verificación. Correcto, Con cambios documentados y Alertas no significan lo mismo. Con cambios documentados indica que existen correcciones y todas constan. Alertas señala que algo no coincide con el registro. Los fichajes anteriores a la activación de la función aparecen como avisos, no como alertas.",
+            "El informe se puede imprimir. La aplicación encadena fichajes y cambios para detectar y dejar constancia de modificaciones, pero no garantiza por sí sola que nadie con acceso directo a la base de datos pueda manipularla. Presenta el resultado como verificación e historial de cambios, no como una imposibilidad absoluta de modificación ni como una garantía de cumplimiento normativo."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Revisión semanal de incidencias de fichaje",
+          "title": "Revisión semanal de incidencias de fichaje",
+          "url": "https://fichara.com/blog/revision-semanal-incidencias-fichaje/"
+        }
+      ],
+      "worksheet": {
+        "filename": "corregir-fichajes-motivo-integridad-historial-fichara.csv",
+        "rows": [
+          [
+            "Referencia de incidencia",
+            "Dato por aclarar",
+            "Motivo preparado",
+            "Historial revisado",
+            "Estado de integridad",
+            "Siguiente acción"
+          ],
+          [
+            "Entrada por revisar",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "",
+            "Contrastar dato"
+          ],
+          [
+            "Salida automática por revisar",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "",
+            "Aclarar hora de salida"
+          ],
+          [
+            "Fichaje manual por revisar",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "",
+            "Revisar valores documentados"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "qr-impreso-rotativo-puesto-ot-cerrada-fichara",
+      "title": "QR de FichaRA: elegir modo y vincular el puesto a una OT",
+      "description": "Distingue QR impreso y rotativo y revisa la OT vinculada: una orden cerrada impide la entrada en el puesto, pero no bloquea la salida.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "Los puestos de fichaje por QR y las órdenes de trabajo son módulos opcionales de FichaRA. Un puesto representa un punto de fichaje, como una obra o un centro. El administrador lo crea en Puestos y el trabajador ficha escaneando su QR con el móvil. El modo elegido y la OT vinculada cambian cómo se utiliza.",
+        "Antes de preparar el puesto, distingue el soporte del código de la imputación del trabajo. Un QR impreso y uno en pantalla no funcionan igual; vincular una OT tampoco es lo mismo que dejarla a elección del trabajador. El CSV adjunto permite revisar esa configuración sin guardar códigos de acceso."
+      ],
+      "sections": [
+        {
+          "heading": "Elegir entre pantalla rotativa y código impreso",
+          "paragraphs": [
+            "En modo Pantalla, el QR se muestra en una pantalla y cambia cada 30 segundos. Ese cambio está pensado para evitar el uso de una foto del código. No lo presentes como una identificación biométrica ni como una garantía absoluta contra cualquier uso indebido: la documentación no describe esas prestaciones.",
+            "En modo Impreso, el QR es fijo y se imprime. Se comprueba la ubicación y el trabajador debe estar dentro del radio permitido, en metros, alrededor del puesto. No atribuyas al código impreso la rotación del modo Pantalla. Son alternativas con funcionamiento distinto, no dos nombres para la misma comprobación."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Decidir cómo se asigna la orden de trabajo",
+          "paragraphs": [
+            "Al crear o editar el puesto se puede elegir una OT. Quien ficha la entrada en ese puesto queda imputado a la orden vinculada y no puede cambiarla. Si no se elige ninguna OT para el puesto, el trabajador indica la orden al fichar. Comprueba cuál de esas dos situaciones necesita vuestro centro.",
+            "Con una OT vinculada se puede marcar solo con QR. Entonces esa orden únicamente se puede fichar escaneando el QR de ese puesto: el trabajador no puede teclear su número ni utilizar el QR de otro puesto. La opción no está disponible sin una OT vinculada. No la expliques como una restricción general que se aplica automáticamente a todas las órdenes."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist para revisar el puesto",
+          "paragraphs": [
+            "Utiliza una fila por puesto en la hoja de trabajo. Las columnas separan modo, radio y vinculación para que una instrucción al equipo no mezcle requisitos de opciones diferentes. No pegues la imagen del QR ni información de acceso dentro del CSV."
+          ],
+          "bullets": [
+            "Confirmar qué puesto se está creando o revisando en Puestos.",
+            "Distinguir si el QR se mostrará en pantalla o se imprimirá.",
+            "Revisar el radio permitido cuando se utiliza el modo impreso.",
+            "Comprobar si hay OT vinculada y si corresponde al trabajo del puesto.",
+            "Revisar si se necesita la opción solo con QR.",
+            "Explicar qué hacer si la entrada se rechaza por una OT cerrada."
+          ]
+        },
+        {
+          "heading": "Resolver el aviso de OT cerrada sin bloquear la salida",
+          "paragraphs": [
+            "Si la OT vinculada está cerrada, el puesto no permite fichar la entrada y muestra un aviso para contactar con administración. La salida nunca se bloquea por ese cierre. Por tanto, no des una instrucción genérica de no se puede fichar: distingue entrada rechazada de salida disponible.",
+            "La solución documentada es avisar a administración para reabrir la OT o cambiar el puesto. No inventes una anulación del control desde el móvil del trabajador. Por separado, una pausa abierta debe cerrarse antes de registrar la salida. Ese requisito no cambia la regla sobre la OT cerrada: son causas distintas y conviene leer el mensaje exacto antes de indicar el siguiente paso."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Horas y gastos por órdenes de trabajo",
+          "title": "Horas y gastos por órdenes de trabajo",
+          "url": "https://fichara.com/blog/rentabilidad-por-obra-ordenes-trabajo/"
+        }
+      ],
+      "worksheet": {
+        "filename": "qr-impreso-rotativo-puesto-ot-cerrada-fichara.csv",
+        "rows": [
+          [
+            "Puesto de referencia",
+            "Modo QR",
+            "Radio en modo impreso",
+            "OT vinculada revisada",
+            "Solo con QR",
+            "Incidencia y siguiente paso"
+          ],
+          [
+            "Puesto en pantalla",
+            "Rotativo",
+            "No corresponde",
+            "Pendiente",
+            "Por decidir",
+            ""
+          ],
+          [
+            "Puesto impreso",
+            "Fijo",
+            "",
+            "Pendiente",
+            "Por decidir",
+            ""
+          ],
+          [
+            "Puesto con entrada rechazada",
+            "Por revisar",
+            "",
+            "Revisar estado",
+            "Por consultar",
+            "Avisar a administración"
+          ]
+        ]
+      }
+    },
+    {
+      "slug": "avisos-fichaje-horarios-cuadrante-limites-fichara",
+      "title": "Avisos de fichaje en FichaRA: revisar horarios y cuadrante antes de confiar en ellos",
+      "description": "Revisa los módulos opcionales de horarios y cuadrante, permisos y ausencias para interpretar los avisos de fichaje sin prometer un control infalible.",
+      "category": "Guías de funciones FichaRA",
+      "status": "ready",
+      "intro": [
+        "Los horarios y avisos, y el Cuadrante de turnos, son módulos opcionales de FichaRA. Los horarios permiten enviar recordatorios y comparar horas previstas con trabajadas. Con el cuadrante activo, los avisos se calculan con el turno asignado. Ninguna de estas ayudas debe presentarse como un control infalible de presencia.",
+        "Para interpretar un aviso hay que revisar la previsión de trabajo y la información que mantiene administración. La hoja CSV adjunta permite contrastar horarios, turnos y ausencias sin convertir una notificación en prueba de lo ocurrido. Es una lista organizativa; no activa avisos ni se importa en la aplicación."
+      ],
+      "sections": [
+        {
+          "heading": "Distinguir horarios definidos y turnos del cuadrante",
+          "paragraphs": [
+            "Al crear un horario, el administrador puede marcar varios días de la semana y elegir varios trabajadores en la misma operación. Después se puede editar o borrar cada horario. Si existen horarios definidos, el balance del trabajador compara las horas previstas y las trabajadas; sin horarios no hay esa comparación.",
+            "Si la empresa usa Cuadrante, los avisos de antes de la entrada, después de entrada o salida y no fichó se calculan según el turno asignado. El margen se configura por empresa entre cinco y treinta minutos. El aviso de salida solo se produce después de terminar el turno, no antes de su finalización."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Comprobar los canales y el aviso del día anterior",
+          "paragraphs": [
+            "Las notificaciones móviles necesitan que el trabajador acepte el permiso del navegador. Si aparece Notificaciones bloqueadas, debe activarlas en los ajustes del navegador para ese sitio. Con el módulo de horarios, los avisos también pueden llegar por SMS cuando el trabajador tiene teléfono registrado. No supongas que todos reciben los mismos canales.",
+            "Cada día, a partir de las 06:00, la aplicación revisa el día anterior y avisa al administrador de quienes debían trabajar y no tienen ningún fichaje. Lo muestra en Hoy y mediante una notificación con la lista. La documentación también describe recordatorio al trabajador con horario y aviso al administrador a los diez minutos del comienzo del turno; con cuadrante, revisa el margen configurable indicado para ese módulo."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Checklist antes de interpretar una ausencia de fichajes",
+          "paragraphs": [
+            "Completa una fila por revisión en el CSV. No escribas ausente solo porque veas un aviso: primero comprueba qué previsión y qué información de ausencias se han utilizado. La falta de notificación tampoco demuestra que todo esté correcto."
+          ],
+          "bullets": [
+            "Confirmar si la referencia es un horario o el turno del cuadrante.",
+            "Revisar el turno asignado y el margen configurado cuando corresponda.",
+            "Comprobar el permiso de notificaciones y el teléfono para SMS.",
+            "Mantener al día los festivos y días no laborables de la empresa.",
+            "Revisar bajas médicas, vacaciones y permisos aprobados.",
+            "Contrastar la incidencia antes de decidir si hay que corregir un fichaje."
+          ]
+        },
+        {
+          "heading": "Entender las exclusiones y mantener la información",
+          "paragraphs": [
+            "El aviso de no fichó ayer no se genera si el día era festivo de empresa o no laborable, si el trabajador estaba de baja médica o tenía vacaciones o permiso aprobado. También tiene en cuenta los días no incluidos en su horario cuando dispone de uno. Por eso la configuración y las ausencias registradas forman parte de la interpretación del resultado.",
+            "El funcionamiento depende de mantener al día festivos, bajas y solicitudes. Si una persona no recibe un recordatorio, revisa primero el canal y la planificación; si aparece una incidencia, aclara qué ocurrió antes de corregir. Los avisos ayudan a detectar cuestiones que merecen revisión, pero no sustituyen esa revisión ni garantizan que se identifiquen todos los olvidos."
+          ],
+          "bullets": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "FichaRA: información pública del producto",
+          "title": "FichaRA: información pública del producto",
+          "url": "https://fichara.com/#funciones"
+        }
+      ],
+      "related": [
+        {
+          "label": "Revisión semanal de incidencias de fichaje",
+          "title": "Revisión semanal de incidencias de fichaje",
+          "url": "https://fichara.com/blog/revision-semanal-incidencias-fichaje/"
+        }
+      ],
+      "worksheet": {
+        "filename": "avisos-fichaje-horarios-cuadrante-limites-fichara.csv",
+        "rows": [
+          [
+            "Referencia de revisión",
+            "Horario o cuadrante",
+            "Turno y margen revisados",
+            "Canal comprobado",
+            "Festivos y ausencias revisados",
+            "Incidencia por aclarar"
+          ],
+          [
+            "Aviso de entrada",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Aviso de salida",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "Pendiente",
+            ""
+          ],
+          [
+            "No fichó ayer",
+            "",
+            "Pendiente",
+            "Pendiente",
+            "Pendiente",
+            ""
+          ]
+        ]
+      }
     }
   ]
 }
