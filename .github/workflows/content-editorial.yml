@@ -2,7 +2,8 @@ name: Contenido editorial FichaRA sin servicios de pago
 
 on:
   schedule:
-    - cron: '17 9 * * 2,5'
+    - cron: '0 10 * * *'
+      timezone: Europe/Madrid
   workflow_dispatch:
     inputs:
       publicar:
@@ -33,8 +34,16 @@ jobs:
           fetch-depth: 0
       - name: Pruebas del publicador sin red
         run: python3 -B -W error::ResourceWarning -m unittest discover -s .github/scripts -p 'test_*.py' -v
+      - name: Comprobar intervalo de tres dias a las diez en Madrid
+        id: calendario
+        run: |
+          python3 .github/scripts/content_calendar.py > .content-calendar.json
+          cat .content-calendar.json
+          echo "due=$(python3 -c 'import json;print(str(json.load(open(".content-calendar.json"))["due"]).lower())')" >> "$GITHUB_OUTPUT"
+          echo "local_date=$(python3 -c 'import json;print(json.load(open(".content-calendar.json"))["local_date"])')" >> "$GITHUB_OUTPUT"
+          cat .content-calendar.json >> "$GITHUB_STEP_SUMMARY"
       - name: Comprobar acceso y tipo de Pages antes de modificar archivos
-        if: env.PUBLICAR == 'true'
+        if: env.PUBLICAR == 'true' && steps.calendario.outputs.due == 'true'
         run: |
           build_type=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type')
           if [ "$build_type" != "legacy" ]; then
@@ -43,11 +52,14 @@ jobs:
           fi
       - name: Preparar un artículo o comprobar la cola
         id: preparar
+        env:
+          DUE: ${{ steps.calendario.outputs.due }}
+          LOCAL_DATE: ${{ steps.calendario.outputs.local_date }}
         run: |
-          if [ "$PUBLICAR" = "true" ]; then
-            python3 .github/scripts/content_publisher.py --apply > .content-run.json
+          if [ "$PUBLICAR" = "true" ] && [ "$DUE" = "true" ]; then
+            python3 .github/scripts/content_publisher.py --date "$LOCAL_DATE" --apply > .content-run.json
           else
-            python3 .github/scripts/content_publisher.py > .content-run.json
+            python3 .github/scripts/content_publisher.py --date "$LOCAL_DATE" > .content-run.json
           fi
           cat .content-run.json
           echo "status=$(python3 -c 'import json;print(json.load(open(".content-run.json"))["status"])')" >> "$GITHUB_OUTPUT"
