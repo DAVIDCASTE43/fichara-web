@@ -686,7 +686,7 @@
       "title": "Vacaciones: cómo separar solicitud, aprobación y cobertura del trabajo",
       "description": "Distingue petición, decisión y preparación de ausencias con una lista orientativa para comunicar respuestas y dejar el trabajo organizado.",
       "category": "Vacaciones y equipo",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "«Ya he pedido esos días» y «esos días están aprobados» no significan lo mismo. Tampoco una aprobación explica por sí sola cómo queda el trabajo pendiente. Separar esas conversaciones puede ayudar a que cada persona entienda qué respuesta tiene y qué falta por organizar.",
         "Este artículo propone un circuito interno de comunicación. No establece derechos, plazos, criterios legales de concesión ni prioridades entre empleados. Las decisiones deben encajar en las condiciones aplicables a vuestra empresa. Aquí nos centramos en identificar la petición, comunicar la decisión y preparar la ausencia sin confundir esos pasos."
@@ -789,7 +789,8 @@
             ""
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-07"
     },
     {
       "slug": "relevo-encargados-servicios-pendientes-decisiones",
