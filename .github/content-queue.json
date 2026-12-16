@@ -797,7 +797,7 @@
       "title": "Relevo entre encargados de servicios: cómo entregar pendientes y decisiones",
       "description": "Prepara un relevo de coordinación con asuntos abiertos, decisiones pendientes y confirmación de recepción, sin rehacer todo el historial del servicio.",
       "category": "Empresas de servicios",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "Cuando cambia la persona que coordina un servicio, un listado de mensajes reenviados puede dejar las mismas dudas que había antes. El nuevo encargado necesita distinguir qué sigue vigente, qué se ha resuelto y qué decisión debe tomar. No necesita reconstruir todas las conversaciones desde el principio.",
         "Esta propuesta se centra en el relevo de coordinación, no en cubrir la ausencia de un operario. Puede servir para un cambio de encargado, una rotación interna o una entrega temporal. Es una forma de ordenar información que el equipo puede adaptar sin sustituir sus instrucciones técnicas o de seguridad."
@@ -907,7 +907,8 @@
             ""
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-16"
     },
     {
       "slug": "preparar-documentacion-mensual-asesoria",

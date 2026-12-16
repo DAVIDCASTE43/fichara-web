@@ -63,3 +63,5 @@ Datos clave:
 - [Revisión semanal de incidencias de fichaje: qué preguntar antes de corregir](https://fichara.com/blog/revision-semanal-incidencias-fichaje/): Propón una revisión semanal de incidencias con datos por confirmar, responsables y próximos pasos, sin rellenar huecos ni forzar coincidencias.
 
 - [Vacaciones: cómo separar solicitud, aprobación y cobertura del trabajo](https://fichara.com/blog/vacaciones-solicitud-aprobacion-cobertura/): Distingue petición, decisión y preparación de ausencias con una lista orientativa para comunicar respuestas y dejar el trabajo organizado.
+
+- [Relevo entre encargados de servicios: cómo entregar pendientes y decisiones](https://fichara.com/blog/relevo-encargados-servicios-pendientes-decisiones/): Prepara un relevo de coordinación con asuntos abiertos, decisiones pendientes y confirmación de recepción, sin rehacer todo el historial del servicio.

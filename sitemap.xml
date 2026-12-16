@@ -13,7 +13,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://fichara.com/blog/</loc><lastmod>2026-12-07</lastmod>
+    <loc>https://fichara.com/blog/</loc><lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -138,4 +138,5 @@
 <url><loc>https://fichara.com/blog/revision-semanal-incidencias-fichaje/</loc>
     <lastmod>2026-12-04</lastmod></url>
 <url><loc>https://fichara.com/blog/vacaciones-solicitud-aprobacion-cobertura/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://fichara.com/blog/relevo-encargados-servicios-pendientes-decisiones/</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
