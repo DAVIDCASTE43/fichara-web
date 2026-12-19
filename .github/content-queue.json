@@ -915,7 +915,7 @@
       "title": "Qué revisar antes de enviar la documentación mensual a la asesoría",
       "description": "Una lista organizativa para acordar el contenido del envío mensual, separar dudas de datos confirmados y comprobar que la asesoría lo ha recibido.",
       "category": "Administración",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "Antes de enviar una carpeta mensual a la asesoría, conviene saber qué espera recibir y qué preguntas siguen abiertas. Adjuntar más archivos no aclara necesariamente el periodo, la versión o el significado de una cifra. Esta guía propone preparar un envío que pueda entenderse sin adivinar su contenido.",
         "No es una lista de obligaciones documentales ni una explicación de cómo calcular nóminas. Acuerda con la asesoría el alcance, el formato y el calendario que correspondan a vuestra relación. La propuesta trata de organizar esa entrega, dejando a cada profesional las comprobaciones que le competen."
@@ -1032,7 +1032,8 @@
             ""
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-19"
     },
     {
       "slug": "prueba-piloto-herramienta-fichaje-equipo",
