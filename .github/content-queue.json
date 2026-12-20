@@ -1036,6 +1036,157 @@
       "published_on": "2026-12-19"
     },
     {
+      "slug": "fichaje-digital-obligatorio-europa",
+      "title": "¿Será obligatorio el fichaje digital en toda Europa? Lo que hay de verdad",
+      "description": "Qué exige ya la UE, qué propone la Comisión y qué preparan España y Alemania. Y por qué no hace falta esperar a una multa para mejorar tus registros.",
+      "category": "Normativa",
+      "status": "published",
+      "intro": [
+        "Se lee a menudo que Europa va a obligar a todas las empresas a fichar de forma digital. La realidad tiene matices: registrar la jornada ya es obligatorio en toda la Unión Europea desde 2019, pero la UE no exige que ese registro sea digital. Son algunos países, como España y Alemania, los que están preparando normas para que lo sea.",
+        "En este artículo te contamos qué hay de verdad a diciembre de 2026, sin alarmismo. Y te explicamos por qué la pregunta importante no es cuándo te van a obligar, sino si tus registros de hoy te sirven de algo. No hace falta esperar a una multa para tenerlos en orden."
+      ],
+      "sections": [
+        {
+          "heading": "Lo que ya es obligatorio en toda la UE desde 2019",
+          "paragraphs": [
+            "En mayo de 2019, el Tribunal de Justicia de la Unión Europea resolvió el caso C-55/18, iniciado por un sindicato español. Concluyó que los Estados miembros deben obligar a las empresas a implantar un sistema objetivo, fiable y accesible que permita computar la jornada diaria de cada trabajador.",
+            "Esa sentencia afecta a todos los países de la UE, pero no es una ley europea de control horario ni dice que el sistema tenga que ser digital. Cada país decide cómo aplicarla. En España ya se hizo con la obligación de registro diario del artículo 34.9 del Estatuto de los Trabajadores, en vigor desde mayo de 2019."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Lo que propone ahora la Comisión Europea",
+          "paragraphs": [
+            "El 15 de diciembre de 2026 la Comisión Europea presentó una propuesta de directiva conocida como Quality Jobs Act (ley de empleo de calidad). Su novedad más comentada es el derecho a la desconexión: los trabajadores podrían no atender comunicaciones ni tareas de trabajo fuera de su horario sin sufrir consecuencias, y las empresas tendrían que informarles de ese derecho.",
+            "Esta propuesta no añade una obligación nueva de registrar la jornada ni de hacerlo en digital: el propio texto indica que complementa las normas actuales sobre tiempo de trabajo, sin modificarlas. Además, todavía tiene que aprobarse en el Parlamento Europeo y en el Consejo y, después, cada país dispondría de dos años para incorporarla a su legislación."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "España y Alemania van hacia el registro digital",
+          "paragraphs": [
+            "En España, el Gobierno tramita un real decreto para que el registro de jornada sea digital y accesible a distancia para la Inspección de Trabajo. A diciembre de 2026 no se ha aprobado ni publicado en el BOE. Tras las elecciones generales del 29 de noviembre, su aprobación queda previsiblemente en manos del próximo Gobierno. Mientras tanto, sigue valiendo cualquier sistema fiable, también el papel.",
+            "En Alemania, registrar la jornada es obligatorio desde una resolución del Tribunal Federal de Trabajo de septiembre de 2022. En junio de 2026 el Ministerio de Trabajo alemán presentó un borrador que exige el registro electrónico y en el mismo día, con multas de hasta 30.000 euros y una excepción para las empresas de hasta diez trabajadores. En noviembre de 2026 seguía siendo un borrador."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "No hace falta esperar a una multa para mejorar tus registros",
+          "paragraphs": [
+            "Es fácil pensar: «cuando sea obligatorio, ya lo cambiaré». Pero unos registros claros te ayudan desde el primer día, haya inspección o no. Estos son algunos ejemplos de lo que ganas hoy:"
+          ],
+          "bullets": [
+            "Si un trabajador reclama horas extra, tus registros son la forma más sencilla de comprobar qué pasó.",
+            "Cerrar la nómina es más rápido cuando las horas, los festivos y las ausencias están en un mismo sitio.",
+            "Sabes cuánto tiempo dedica tu equipo a cada obra, cliente o servicio, y puedes ver qué trabajos te salen rentables.",
+            "Se acaban las discusiones del tipo «yo llegué antes»: el trabajador y la empresa ven los mismos datos.",
+            "Si mañana llega la obligación digital, ya estarás preparado y no tendrás que cambiar todo con prisas."
+          ]
+        },
+        {
+          "heading": "Revisa tus registros este mes",
+          "paragraphs": [
+            "Te proponemos una revisión rápida, sin necesidad de cambiar de sistema. Puedes usar la lista descargable de abajo para anotar cómo estás y qué quieres mejorar."
+          ],
+          "bullets": [
+            "¿Cada trabajador registra su propia entrada y salida, el mismo día?",
+            "¿Se ve quién corrige un registro, cuándo y por qué?",
+            "¿Puedes sacar el registro de cualquier mes en pocos minutos si te lo piden?",
+            "¿Guardas los registros de los últimos cuatro años?",
+            "¿Los trabajadores pueden consultar sus propios registros?",
+            "¿Las horas extra y las ausencias quedan registradas y separadas?"
+          ]
+        },
+        {
+          "heading": "En resumen",
+          "paragraphs": [
+            "Europa ya obliga a registrar la jornada desde 2019, pero no impone el formato digital. Lo nuevo de la Comisión Europea es el derecho a la desconexión, no un fichaje obligatorio común. España y Alemania sí preparan normas para que el registro sea digital, aunque a diciembre de 2026 ninguna está aprobada.",
+            "Lo que sí puedes decidir ya es tener unos registros fiables que te sirvan para trabajar mejor. Este artículo es informativo y no sustituye el asesoramiento de un profesional para tu caso concreto."
+          ],
+          "bullets": []
+        }
+      ],
+      "worksheet": {
+        "filename": "revision-registros-jornada.csv",
+        "rows": [
+          [
+            "Comprobación",
+            "Situación actual",
+            "Responsable",
+            "Estado",
+            "Próxima acción"
+          ],
+          [
+            "Cada trabajador registra su entrada y salida el mismo día",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Las correcciones dejan rastro de quién, cuándo y por qué",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "El registro de un mes se obtiene en pocos minutos",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Se conservan los registros de los últimos cuatro años",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Los trabajadores pueden consultar sus registros",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ],
+          [
+            "Horas extra y ausencias registradas por separado",
+            "",
+            "",
+            "Pendiente",
+            ""
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "title": "Tribunal de Justicia de la UE: sentencia C-55/18 sobre el registro de jornada (comunicado)",
+          "url": "https://curia.europa.eu/jcms/jcms/p1_2007180/es"
+        },
+        {
+          "title": "Comisión Europea: propuesta de Quality Jobs Act (15 de diciembre de 2026, en inglés)",
+          "url": "https://employment-social-affairs.ec.europa.eu/document/download/2e4e1407-74c5-4b47-a36b-b5c86b7dbd83_en?filename=2026_Quality+Jobs+Act.pdf"
+        },
+        {
+          "title": "Estatuto de los Trabajadores, artículo 34.9 (BOE)",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
+        }
+      ],
+      "related": [
+        {
+          "title": "Jornada de 37,5 horas y fichaje digital obligatorio",
+          "url": "https://fichara.com/blog/jornada-375-horas-fichaje-digital-obligatorio/"
+        },
+        {
+          "title": "Multas por no llevar el registro de jornada",
+          "url": "https://fichara.com/blog/multas-no-llevar-registro-jornada/"
+        }
+      ],
+      "published_on": "2026-12-20"
+    },
+    {
       "slug": "prueba-piloto-herramienta-fichaje-equipo",
       "title": "Cómo organizar una prueba piloto de fichaje antes de cambiar de herramienta",
       "description": "Delimita una prueba piloto con tareas observables, dudas y criterio de salida, sin confundir una demostración con el uso cotidiano del equipo.",
