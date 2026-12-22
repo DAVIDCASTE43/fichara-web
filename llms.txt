@@ -8,7 +8,7 @@ Datos clave:
 - Pensado para pymes de construcción, empresas de servicios (limpieza, mantenimiento), talleres mecánicos y talleres de chapa y pintura.
 - Cumple la normativa española de registro de jornada.
 - Disponible en web y como app Android.
-- Hay una demo gratuita para probarlo sin registrarse.
+- Hay una demo gratuita para probarlo sin registrarse: se entra con un clic y cada visitante tiene su propia demo privada con datos de ejemplo.
 - Contacto: administracion@fichara.com
 
 ## Producto
@@ -16,7 +16,7 @@ Datos clave:
 - [Página principal](https://fichara.com/): qué es FichaRA, funciones, precios y contacto
 - [Funciones](https://fichara.com/#funciones): fichaje, gastos, OTs, nóminas, vacaciones y documentos
 - [Precios](https://fichara.com/#precio): planes Básico, Medio y Premium con precio fijo anual
-- [Demo gratuita](https://demofichara-production.up.railway.app/): entorno de prueba con todas las funciones
+- [Demo gratuita](https://demofichara-production.up.railway.app/): entorno de prueba con todas las funciones; cada visitante tiene su propia demo privada
 - [Preguntas frecuentes](https://fichara.com/preguntas-frecuentes/): precio por tamaño de plantilla, cómo se ficha, validez ante la Inspección, datos y soporte
 
 ## Soluciones por sector
