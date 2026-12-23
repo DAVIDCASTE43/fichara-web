@@ -59,6 +59,12 @@
       "url": "https://fichara.com/blog/fichaje-digital-obligatorio-europa/",
       "date": "2026-12-20",
       "deployment": "not_verified"
+    },
+    {
+      "slug": "prueba-piloto-herramienta-fichaje-equipo",
+      "url": "https://fichara.com/blog/prueba-piloto-herramienta-fichaje-equipo/",
+      "date": "2026-12-23",
+      "deployment": "not_verified"
     }
   ]
 }

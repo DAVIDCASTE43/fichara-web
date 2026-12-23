@@ -1191,7 +1191,7 @@
       "title": "Cómo organizar una prueba piloto de fichaje antes de cambiar de herramienta",
       "description": "Delimita una prueba piloto con tareas observables, dudas y criterio de salida, sin confundir una demostración con el uso cotidiano del equipo.",
       "category": "Organización de pruebas",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "Ver una demostración y utilizar una herramienta durante el trabajo son experiencias distintas. Una prueba piloto permite observar instrucciones confusas, dudas de uso y tareas que siguen necesitando otro soporte. Para que sirva, conviene acordar qué se prueba y qué decisión se tomará con lo aprendido.",
         "Esta propuesta comienza después de la demo: organiza la ejecución y la evaluación, no la selección de proveedores. No presupone pruebas gratuitas, prestaciones contratadas ni disponibilidad de un entorno específico. Antes de empezar, confirma las condiciones y evita sustituir un registro que necesitéis mantener por una prueba no validada."
@@ -1308,7 +1308,8 @@
             ""
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-23"
     },
     {
       "slug": "organizar-acceso-documentos-equipo",

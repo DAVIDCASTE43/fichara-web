@@ -69,3 +69,5 @@ Datos clave:
 - [Qué revisar antes de enviar la documentación mensual a la asesoría](https://fichara.com/blog/preparar-documentacion-mensual-asesoria/): Una lista organizativa para acordar el contenido del envío mensual, separar dudas de datos confirmados y comprobar que la asesoría lo ha recibido.
 
 - [¿Será obligatorio el fichaje digital en toda Europa? Lo que hay de verdad](https://fichara.com/blog/fichaje-digital-obligatorio-europa/): Qué exige ya la UE, qué propone la Comisión y qué preparan España y Alemania. Y por qué no hace falta esperar a una multa para mejorar tus registros.
+
+- [Cómo organizar una prueba piloto de fichaje antes de cambiar de herramienta](https://fichara.com/blog/prueba-piloto-herramienta-fichaje-equipo/): Delimita una prueba piloto con tareas observables, dudas y criterio de salida, sin confundir una demostración con el uso cotidiano del equipo.
