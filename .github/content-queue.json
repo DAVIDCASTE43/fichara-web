@@ -1316,7 +1316,7 @@
       "title": "Quién necesita ver qué documentos: una propuesta para ordenar el acceso del equipo",
       "description": "Relaciona documentos con tareas y personas, revisa carpetas y cambios de puesto y prepara preguntas sobre accesos sin dar garantías legales.",
       "category": "Gestión documental",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "Compartir una carpeta con todo el equipo puede parecer cómodo, pero no explica quién necesita cada documento ni para qué. Antes de repartir enlaces, conviene relacionar la información con las tareas. Esa conversación permite detectar tanto documentos que faltan como copias que circulan sin una finalidad clara.",
         "Esta propuesta es organizativa. No determina permisos legales, plazos de conservación ni garantías de protección de datos. Para esas decisiones, consulta el criterio profesional que corresponda. Aquí se plantea una forma de preparar el inventario y formular preguntas concretas sobre el acceso, sin sustituir esa revisión."
@@ -1426,7 +1426,8 @@
             "Acordar alternativa"
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-26"
     },
     {
       "slug": "revisar-pendientes-taller-planificar-semana",
