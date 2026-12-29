@@ -1434,7 +1434,7 @@
       "title": "Pendientes del taller: qué revisar antes de asignar el trabajo de la semana",
       "description": "Ordena trabajos pendientes del taller según bloqueos, información y capacidad disponible antes de asignarlos, sin confundir revisión con cierre de órdenes.",
       "category": "Talleres",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "Tener varias reparaciones abiertas no significa que todas puedan empezar el lunes. Puede faltar una confirmación, un material o una aclaración técnica. Antes de repartir nombres en la planificación, conviene separar el trabajo listo para avanzar del que todavía depende de algo.",
         "Esta propuesta trata de la preparación semanal del trabajo pendiente, no del cierre de órdenes ni de la validación técnica de una reparación. Los criterios de seguridad, las condiciones del taller y las decisiones técnicas siguen su propio procedimiento. La lista ayuda a formular preguntas antes de asignar, sin prometer una planificación perfecta."
@@ -1551,7 +1551,8 @@
             ""
           ]
         ]
-      }
+      },
+      "published_on": "2026-12-29"
     },
     {
       "slug": "cuadrante-borrador-publicar-mes-fichara",
