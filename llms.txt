@@ -75,3 +75,5 @@ Datos clave:
 - [Quién necesita ver qué documentos: una propuesta para ordenar el acceso del equipo](https://fichara.com/blog/organizar-acceso-documentos-equipo/): Relaciona documentos con tareas y personas, revisa carpetas y cambios de puesto y prepara preguntas sobre accesos sin dar garantías legales.
 
 - [Pendientes del taller: qué revisar antes de asignar el trabajo de la semana](https://fichara.com/blog/revisar-pendientes-taller-planificar-semana/): Ordena trabajos pendientes del taller según bloqueos, información y capacidad disponible antes de asignarlos, sin confundir revisión con cierre de órdenes.
+
+- [Cuadrante de FichaRA: revisar el borrador antes de publicar el mes](https://fichara.com/blog/cuadrante-borrador-publicar-mes-fichara/): Prepara centros y turnos, revisa cobertura y distingue borrador de mes publicado en el módulo opcional Cuadrante de FichaRA.

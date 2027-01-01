@@ -1559,7 +1559,7 @@
       "title": "Cuadrante de FichaRA: revisar el borrador antes de publicar el mes",
       "description": "Prepara centros y turnos, revisa cobertura y distingue borrador de mes publicado en el módulo opcional Cuadrante de FichaRA.",
       "category": "Guías de funciones FichaRA",
-      "status": "ready",
+      "status": "published",
       "intro": [
         "El Cuadrante de turnos es un módulo opcional de FichaRA que se activa por empresa. Permite preparar la distribución mensual antes de mostrarla a los trabajadores. La distinción decisiva es esta: rellenar casillas no publica el calendario. Todo sigue en borrador hasta que el administrador pulsa Publicar mes.",
         "Esta guía se centra en revisar esa preparación y decidir cuándo hacerla visible. El cuadrante no publica por su cuenta ni garantiza que una distribución sea correcta. La hoja CSV adjunta es una ayuda organizativa para comprobar el mes, no un archivo que se importe en la aplicación."
@@ -1646,7 +1646,8 @@
             "Sin decidir"
           ]
         ]
-      }
+      },
+      "published_on": "2027-01-01"
     },
     {
       "slug": "importar-excel-cuadrante-confirmar-sin-sobrescribir",
